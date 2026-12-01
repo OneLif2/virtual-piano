@@ -170,3 +170,107 @@
     display:block!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;
   }
 }
+
+/* Difficulty remains available with the song picker in dense phone reading. */
+@media screen and (max-width:660px){
+ body.dense-reader .controls{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center}
+ body.dense-reader .controls .transport{grid-column:1/-1}
+ body.dense-reader:not(.dense-tools) .controls>label.song-choice{display:flex;grid-column:1;width:auto;min-width:0}
+ body.dense-reader:not(.dense-tools) .controls>label.level-choice{display:flex;grid-column:2;min-width:0}
+ body.dense-reader .level-choice select{max-width:100px;min-width:75px}
+ body.dense-reader .controls>.timeline,body.dense-reader .controls>#arrangement{grid-column:1/-1;width:100%}
+}
+
+/* Synchronized horizontal single-line cue strip embedded in Grand Staff Studio */
+.pager #horizToggle{padding:4px 9px;font-size:12px}
+.pager #horizToggle[aria-pressed="true"]{color:#164939;background:#d2e8d9;border-color:#699981}
+#moonAudioToggle{min-height:32px;font-size:12px}
+#moonAudioToggle[aria-pressed="true"]{border-color:#f4bd6e;color:#ffe6b5;background:#362d1c}
+.staff-horiz-cue{
+  margin:8px 0 6px;
+  border-radius:8px;
+  background:linear-gradient(180deg,#0f1e22 0%,#13272b 100%);
+  border:1px solid #2b484c;
+  color:#e4eeea;
+  overflow:hidden;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+}
+.staff-horiz-cue[hidden]{display:none}
+.staff-horiz-head{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:4px 10px;
+  border-bottom:1px solid rgba(164,231,204,.14);
+  background:rgba(9,19,22,.48);
+  font-size:11px;color:#acc1b9;
+}
+.staff-horiz-badge{
+  font-weight:700;letter-spacing:.06em;color:#8ce8c7;white-space:nowrap;
+}
+#staffHorizMeta{
+  font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;
+  font-size:11px;color:#d6ebe3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.staff-horiz-lane{
+  position:relative;
+  height:74px;
+  overflow:hidden;
+  cursor:pointer;
+  user-select:none;
+  background:
+    repeating-linear-gradient(180deg,transparent 0,transparent 24px,rgba(164,231,204,.045) 24px,rgba(164,231,204,.045) 25px);
+}
+.staff-horiz-lane[data-lanes="1"]{height:52px}
+.staff-horiz-lane[data-lanes="2"]{height:74px}
+.staff-horiz-lane[data-lanes="3"]{height:96px}
+.staff-horiz-lane[data-lanes="4"]{height:118px}
+.staff-horiz-playhead{
+  position:absolute;top:0;bottom:0;left:22%;width:2px;
+  background:linear-gradient(180deg,rgba(94,234,212,.2),#5eead4 35%,#5eead4 65%,rgba(94,234,212,.2));
+  box-shadow:0 0 10px rgba(94,234,212,.72);
+  z-index:3;pointer-events:none;
+}
+.staff-horiz-track{
+  position:absolute;inset:0;will-change:transform;pointer-events:none;
+}
+.sh-bar{
+  position:absolute;top:0;bottom:0;width:1px;
+  background:rgba(164,231,204,.14);
+}
+.sh-bar span{
+  position:absolute;top:2px;left:4px;
+  font:600 9px/1 ui-monospace,monospace;
+  color:rgba(172,193,185,.58);
+}
+.sh-note{
+  position:absolute;height:20px;transform:translateY(-50%);
+  display:flex;align-items:center;
+  font:700 13px/1 ui-monospace,"Cascadia Mono",Consolas,monospace;
+  color:#e8f5ef;white-space:nowrap;
+  transition:color .08s ease,opacity .08s ease;
+}
+.sh-note.bass{color:#b7cff6}
+.sh-note .sh-key{
+  position:relative;z-index:2;
+  padding:1px 4px;border-radius:4px;
+  background:rgba(15,30,34,.82);
+}
+.sh-note .sh-tail{
+  position:absolute;left:0;top:50%;height:2px;margin-top:-1px;
+  background:rgba(210,238,228,.72);border-radius:1px;z-index:1;
+}
+.sh-note.bass .sh-tail{background:rgba(156,192,248,.68)}
+.sh-note.is-done{opacity:.38}
+.sh-note.is-now{color:#ffe09c;opacity:1}
+.sh-note.is-now .sh-key{
+  color:#112321;background:#74eec9;
+  box-shadow:0 0 10px rgba(116,238,201,.65);
+}
+.sh-note.is-now .sh-tail{background:#74eec9;height:2.5px}
+body.dense-reader .staff-horiz-cue{flex:none;margin:3px 0 2px}
+body.dense-reader .staff-horiz-head{padding:2px 8px;font-size:10px}
+body.dense-reader .staff-horiz-lane{height:48px}
+body.dense-reader .staff-horiz-lane[data-lanes="2"]{height:62px}
+body.dense-reader .staff-horiz-lane[data-lanes="3"]{height:78px}
+body.dense-reader .staff-horiz-lane[data-lanes="4"]{height:92px}
+@media(max-width:660px){.pager #horizToggle{padding:4px;font-size:11px}.staff-horiz-head{padding:3px 7px}}
+@media print{.staff-horiz-cue,.pager #horizToggle{display:none!important}}

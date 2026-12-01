@@ -96,21 +96,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="2">
       <note>
@@ -207,21 +192,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="3">
       <note>
@@ -271,47 +241,25 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>CL</text>
+          <text>c</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -370,47 +318,25 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>k</text>
+          <text>v</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -468,47 +394,26 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>CL</text>
+          <text>j</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -533,11 +438,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -553,11 +465,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -573,11 +491,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -586,21 +510,6 @@
         <rest />
         <duration>576</duration>
         <voice>2</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -658,47 +567,25 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>CL</text>
+          <text>c</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -756,47 +643,25 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>k</text>
+          <text>v</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -837,37 +702,9 @@
         <duration>576</duration>
       </backup>
       <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -912,11 +749,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -960,21 +803,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -1021,11 +849,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1072,21 +906,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="12">
       <note>
@@ -1130,11 +949,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1181,21 +1006,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="13">
       <note>
@@ -1239,11 +1049,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1283,21 +1099,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -1374,29 +1175,42 @@
       </note>
       <note>
         <rest />
-        <duration>480</duration>
+        <duration>192</duration>
         <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>p</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
         <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1473,26 +1287,38 @@
         </lyric>
       </note>
       <note>
-        <rest />
-        <duration>384</duration>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
         <voice>2</voice>
-        <type>quarter</type>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>192</duration>
+        <voice>2</voice>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
     </measure>
     <measure number="16">
@@ -1531,11 +1357,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1551,11 +1384,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -1585,21 +1425,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="17">
       <note>
@@ -1616,11 +1441,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1636,11 +1467,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1660,38 +1497,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -1736,11 +1543,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1783,21 +1596,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="19">
       <note>
@@ -1835,11 +1633,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1883,21 +1687,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="20">
       <note>
@@ -1934,11 +1723,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -1954,11 +1750,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -1988,21 +1791,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="21">
       <note>
@@ -2019,11 +1807,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2039,11 +1833,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2063,38 +1863,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -2139,11 +1909,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2186,21 +1962,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="23">
       <note>
@@ -2237,11 +1998,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2285,21 +2052,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="24">
       <note>
@@ -2336,11 +2088,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2383,21 +2141,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="25">
       <note>
@@ -2409,28 +2152,28 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
         <lyric number="1" name="PC key">
-          <text>p</text>
+          <text>b</text>
         </lyric>
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>C</step>
+          <octave>5</octave>
         </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
         <lyric number="1" name="PC key">
-          <text>z</text>
+          <text>b</text>
         </lyric>
       </note>
       <note>
@@ -2482,21 +2225,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -2582,21 +2310,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="27">
       <note>
@@ -2652,47 +2365,25 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>o</text>
+          <text>.</text>
         </lyric>
       </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
       <backup>
         <duration>576</duration>
       </backup>
-      <note print-object="no">
+      <note>
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -2717,11 +2408,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2737,11 +2434,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2761,37 +2464,9 @@
         <duration>576</duration>
       </backup>
       <note>
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>r</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -2878,37 +2553,9 @@
         <duration>576</duration>
       </backup>
       <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -2947,11 +2594,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -2995,21 +2649,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -3056,11 +2695,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -3104,21 +2749,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -3213,21 +2843,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -3338,21 +2953,6 @@
         <type>quarter</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="34">
       <note>
@@ -3434,32 +3034,9 @@
         <duration>576</duration>
       </backup>
       <note>
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>r</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -3575,21 +3152,6 @@
         <type>quarter</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="36">
       <note>
@@ -3671,32 +3233,9 @@
         <duration>576</duration>
       </backup>
       <note>
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>r</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
         <rest />
         <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -3789,21 +3328,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="38">
       <note>
@@ -3847,11 +3371,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -3877,21 +3408,6 @@
         <rest />
         <duration>576</duration>
         <voice>2</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -3943,11 +3459,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -3963,11 +3486,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -3976,21 +3506,6 @@
         <rest />
         <duration>576</duration>
         <voice>2</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -4015,11 +3530,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4035,11 +3557,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4055,11 +3584,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -4068,21 +3604,6 @@
         <rest />
         <duration>576</duration>
         <voice>2</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -4107,11 +3628,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4127,11 +3654,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4151,38 +3684,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -4227,11 +3730,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4274,21 +3783,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="43">
       <note>
@@ -4326,11 +3820,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4374,21 +3874,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="44">
       <note>
@@ -4425,11 +3910,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4445,11 +3937,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -4479,21 +3978,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="45">
       <note>
@@ -4510,11 +3994,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4530,11 +4020,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4554,38 +4050,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -4630,11 +4096,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4677,21 +4149,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="47">
       <note>
@@ -4728,11 +4185,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4776,21 +4239,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="48">
       <note>
@@ -4827,11 +4275,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4875,21 +4329,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -4936,11 +4375,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -4987,21 +4432,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="50">
       <note>
@@ -5045,11 +4475,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5096,21 +4532,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="51">
       <note>
@@ -5154,11 +4575,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5198,21 +4625,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -5289,29 +4701,42 @@
       </note>
       <note>
         <rest />
-        <duration>480</duration>
+        <duration>192</duration>
         <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>p</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
         <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -5395,26 +4820,38 @@
         </lyric>
       </note>
       <note>
-        <rest />
-        <duration>384</duration>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
         <voice>2</voice>
-        <type>quarter</type>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>192</duration>
+        <voice>2</voice>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
     </measure>
     <measure number="54">
@@ -5453,11 +4890,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5473,11 +4917,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -5507,21 +4958,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="55">
       <note>
@@ -5538,11 +4974,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5558,11 +5000,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5582,38 +5030,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -5658,11 +5076,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5705,21 +5129,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="57">
       <note>
@@ -5757,11 +5166,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5805,21 +5220,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="58">
       <note>
@@ -5856,11 +5256,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5876,11 +5283,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -5910,21 +5324,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="59">
       <note>
@@ -5941,11 +5340,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5961,11 +5366,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -5985,38 +5396,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -6061,11 +5442,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -6108,21 +5495,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="61">
       <note>
@@ -6159,11 +5531,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -6207,21 +5585,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="62">
       <note>
@@ -6233,8 +5596,9 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
         </pitch>
         <duration>192</duration>
         <tie type="start" />
@@ -6245,7 +5609,7 @@
           <tied type="start" />
         </notations>
         <lyric number="1" name="PC key">
-          <text>p</text>
+          <text>h</text>
         </lyric>
       </note>
       <backup>
@@ -6276,27 +5640,13 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="63">
       <note>
         <pitch>
-          <step>E</step>
-          <octave>4</octave>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
         </pitch>
         <duration>384</duration>
         <tie type="stop" />
@@ -6309,8 +5659,8 @@
       </note>
       <note>
         <pitch>
-          <step>F</step>
-          <octave>4</octave>
+          <step>D</step>
+          <octave>5</octave>
         </pitch>
         <duration>192</duration>
         <tie type="start" />
@@ -6321,7 +5671,7 @@
           <tied type="start" />
         </notations>
         <lyric number="1" name="PC key">
-          <text>z</text>
+          <text>n</text>
         </lyric>
       </note>
       <backup>
@@ -6352,27 +5702,234 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="64">
       <note>
         <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
           <step>F</step>
-          <octave>4</octave>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="65">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="66">
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>384</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="67">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
         </pitch>
         <duration>192</duration>
         <tie type="stop" />
@@ -6386,7 +5943,6 @@
       <note>
         <pitch>
           <step>C</step>
-          <alter>1</alter>
           <octave>5</octave>
         </pitch>
         <duration>96</duration>
@@ -6394,15 +5950,665 @@
         <type>16th</type>
         <staff>1</staff>
         <lyric number="1" name="PC key">
-          <text>h</text>
+          <text>b</text>
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>a</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="68">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>8</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="69">
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <rest />
+        <duration>576</duration>
+        <voice>2</voice>
+        <type>half</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>3</normal-notes>
+          <normal-type>half</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="70">
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>384</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>h</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="71">
+      <note>
+        <pitch>
+          <step>C</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>384</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="72">
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="73">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>,</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>CL</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="74">
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>384</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>quarter</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>1</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="75">
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="start" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="start" />
+        </notations>
+        <lyric number="1" name="PC key">
+          <text>f</text>
+        </lyric>
+      </note>
+      <backup>
+        <duration>576</duration>
+      </backup>
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>1</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>480</duration>
+        <voice>2</voice>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>4</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
+        <staff>2</staff>
+      </note>
+    </measure>
+    <measure number="76">
+      <note>
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <tie type="stop" />
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <notations>
+          <tied type="stop" />
+        </notations>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -6427,7 +6633,8 @@
       </backup>
       <note>
         <pitch>
-          <step>A</step>
+          <step>B</step>
+          <alter>-1</alter>
           <octave>2</octave>
         </pitch>
         <duration>96</duration>
@@ -6435,7 +6642,7 @@
         <type>16th</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>CL</text>
+          <text>1</text>
         </lyric>
       </note>
       <note>
@@ -6450,23 +6657,8 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
-    <measure number="65">
+    <measure number="77">
       <note>
         <pitch>
           <step>G</step>
@@ -6518,1043 +6710,6 @@
       </backup>
       <note>
         <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="66">
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>384</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>quarter</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>z</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="67">
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>p</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>a</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="68">
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>D</step>
-          <alter>1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>8</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="69">
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>p</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>k</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="70">
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>384</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>quarter</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>p</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="71">
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>384</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>quarter</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>z</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="72">
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>h</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>n</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="73">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>n</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>n</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="74">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>384</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>quarter</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>x</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>1</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="75">
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>z</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>1</voice>
-        <type>16th</type>
-        <staff>1</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>o</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>1</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="76">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>o</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>1</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>480</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-    </measure>
-    <measure number="77">
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="stop" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <lyric number="1" name="PC key">
-          <text>o</text>
-        </lyric>
-      </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>192</duration>
-        <tie type="start" />
-        <voice>1</voice>
-        <type>eighth</type>
-        <staff>1</staff>
-        <notations>
-          <tied type="start" />
-        </notations>
-        <lyric number="1" name="PC key">
-          <text>i</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note>
-        <pitch>
           <step>B</step>
           <octave>2</octave>
         </pitch>
@@ -7578,26 +6733,11 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="78">
       <note>
         <pitch>
-          <step>C</step>
+          <step>A</step>
           <octave>4</octave>
         </pitch>
         <duration>192</duration>
@@ -7618,7 +6758,7 @@
       </note>
       <note>
         <pitch>
-          <step>E</step>
+          <step>B</step>
           <octave>4</octave>
         </pitch>
         <duration>192</duration>
@@ -7626,7 +6766,7 @@
         <type>eighth</type>
         <staff>1</staff>
         <lyric number="1" name="PC key">
-          <text>p</text>
+          <text>v</text>
         </lyric>
       </note>
       <backup>
@@ -7634,31 +6774,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>E</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>e</text>
-        </lyric>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -7711,31 +6828,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>4</text>
-        </lyric>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -7841,38 +6935,8 @@
       </backup>
       <note>
         <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>y</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -7978,38 +7042,8 @@
       </backup>
       <note>
         <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>y</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -8116,38 +7150,8 @@
       </backup>
       <note>
         <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>y</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -8264,21 +7268,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="84">
       <note>
@@ -8356,11 +7345,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -8369,21 +7365,6 @@
         <rest />
         <duration>576</duration>
         <voice>2</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -8408,11 +7389,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8428,11 +7415,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8452,38 +7445,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -8528,11 +7491,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8575,21 +7544,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="87">
       <note>
@@ -8627,11 +7581,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8675,21 +7635,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="88">
       <note>
@@ -8726,11 +7671,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8746,11 +7698,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -8780,21 +7739,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="89">
       <note>
@@ -8811,11 +7755,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8831,11 +7781,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8855,38 +7811,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -8931,11 +7857,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -8978,21 +7910,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="91">
       <note>
@@ -9029,11 +7946,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9077,21 +8000,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="92">
       <note>
@@ -9128,11 +8036,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9176,21 +8090,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -9237,11 +8136,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9288,21 +8193,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="94">
       <note>
@@ -9346,11 +8236,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>n</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9397,21 +8293,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="95">
       <note>
@@ -9455,11 +8336,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9499,21 +8386,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -9590,29 +8462,42 @@
       </note>
       <note>
         <rest />
-        <duration>480</duration>
+        <duration>192</duration>
         <voice>2</voice>
-        <type>quarter</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>5</normal-notes>
-          <normal-type>quarter</normal-type>
-        </time-modification>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>p</text>
+        </lyric>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
         <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -9696,26 +8581,38 @@
         </lyric>
       </note>
       <note>
-        <rest />
-        <duration>384</duration>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
         <voice>2</voice>
-        <type>quarter</type>
+        <type>16th</type>
+        <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>m</text>
+        </lyric>
+      </note>
+      <note>
+        <rest />
+        <duration>192</duration>
+        <voice>2</voice>
+        <type>eighth</type>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
+      <note>
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>2</voice>
+        <type>16th</type>
         <staff>2</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
     </measure>
     <measure number="98">
@@ -9754,11 +8651,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9774,11 +8678,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -9808,21 +8719,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="99">
       <note>
@@ -9839,11 +8735,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9859,11 +8761,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -9883,38 +8791,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -9959,11 +8837,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10006,21 +8890,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="101">
       <note>
@@ -10058,11 +8927,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10106,21 +8981,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="102">
       <note>
@@ -10157,11 +9017,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10177,11 +9044,18 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>D</step>
+          <alter>1</alter>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>j</text>
+        </lyric>
       </note>
       <backup>
         <duration>576</duration>
@@ -10211,21 +9085,6 @@
         </time-modification>
         <staff>2</staff>
       </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
     </measure>
     <measure number="103">
       <note>
@@ -10242,11 +9101,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>B</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>v</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10262,11 +9127,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>b</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10286,38 +9157,8 @@
       </backup>
       <note>
         <rest />
-        <duration>384</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>96</duration>
-        <voice>2</voice>
-        <type>16th</type>
-        <staff>2</staff>
-      </note>
-      <backup>
         <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
+        <voice>2</voice>
         <type>half</type>
         <time-modification>
           <actual-notes>4</actual-notes>
@@ -10362,11 +9203,17 @@
         </lyric>
       </note>
       <note>
-        <rest />
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
         <duration>96</duration>
         <voice>1</voice>
         <type>16th</type>
         <staff>1</staff>
+        <lyric number="1" name="PC key">
+          <text>c</text>
+        </lyric>
       </note>
       <note>
         <pitch>
@@ -10406,21 +9253,6 @@
           <actual-notes>4</actual-notes>
           <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
-        </time-modification>
-        <staff>2</staff>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>576</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <time-modification>
-          <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
-          <normal-type>half</normal-type>
         </time-modification>
         <staff>2</staff>
       </note>
@@ -10504,51 +9336,15 @@
       </note>
       <note>
         <rest />
-        <duration>288</duration>
+        <duration>480</duration>
         <voice>2</voice>
         <type>quarter</type>
         <time-modification>
           <actual-notes>4</actual-notes>
-          <normal-notes>3</normal-notes>
+          <normal-notes>5</normal-notes>
           <normal-type>quarter</normal-type>
         </time-modification>
         <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>1</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>4</text>
-        </lyric>
-      </note>
-      <backup>
-        <duration>576</duration>
-      </backup>
-      <note print-object="no">
-        <rest />
-        <duration>384</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>192</duration>
-        <voice>3</voice>
-        <type>eighth</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>CL</text>
-        </lyric>
       </note>
       <barline location="right">
         <bar-style>light-heavy</bar-style>

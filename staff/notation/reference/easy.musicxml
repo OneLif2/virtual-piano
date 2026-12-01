@@ -246,43 +246,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -354,43 +321,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -462,43 +396,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -570,43 +471,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -740,43 +608,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -919,43 +754,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1089,43 +891,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1259,43 +1028,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1477,43 +1213,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1694,43 +1397,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -1912,43 +1582,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -2127,43 +1764,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -2259,23 +1863,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
         <rest />
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>3</voice>
-        <type>quarter</type>
+        <type>half</type>
         <staff>2</staff>
       </note>
       <note>
@@ -2367,43 +1958,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -2497,23 +2055,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
         <rest />
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>3</voice>
-        <type>quarter</type>
+        <type>half</type>
         <staff>2</staff>
       </note>
       <note>
@@ -2635,43 +2180,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -2856,43 +2368,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -3077,43 +2556,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -3301,43 +2747,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -3522,43 +2935,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -3658,43 +3038,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -3793,43 +3140,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -4282,43 +3596,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -4499,43 +3780,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -4717,43 +3965,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -4934,43 +4149,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -5153,43 +4335,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -5368,43 +4517,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -5584,43 +4700,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -5801,43 +4884,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6020,43 +5070,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6238,43 +5255,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6458,43 +5442,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6673,43 +5624,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6782,43 +5700,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -6921,43 +5806,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7044,43 +5896,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7184,43 +6003,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7381,43 +6167,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7531,43 +6284,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7728,43 +6448,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -7911,43 +6598,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -8036,23 +6690,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
         <rest />
-        <duration>8</duration>
+        <duration>16</duration>
         <voice>3</voice>
-        <type>quarter</type>
+        <type>half</type>
         <staff>2</staff>
       </note>
       <note>
@@ -8316,43 +6957,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -8438,43 +7046,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -8579,43 +7154,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -8688,43 +7230,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -8857,43 +7366,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -9026,43 +7502,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -9197,43 +7640,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>⇥</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -9365,43 +7775,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-      </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>2</octave>
-        </pitch>
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>L⇧</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>8</duration>
-        <voice>3</voice>
-        <type>quarter</type>
+        <type>whole</type>
         <staff>2</staff>
       </note>
     </measure>
@@ -9441,24 +7818,10 @@
         <duration>32</duration>
       </backup>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>8</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>3</voice>
-        <type>quarter</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>w</text>
-        </lyric>
-      </note>
-      <note>
-        <rest />
-        <duration>24</duration>
-        <voice>3</voice>
-        <type>half</type>
-        <dot />
+        <type>whole</type>
         <staff>2</staff>
       </note>
       <barline location="right">

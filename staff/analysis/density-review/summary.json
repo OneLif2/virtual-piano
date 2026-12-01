@@ -1,11 +1,11 @@
 {
-  "analysis_version": 3,
+  "analysis_version": 4,
   "song_id": "reference",
   "title": "Canon in D",
   "edition": "Mutopia 2047 · D 大調總譜",
   "notice": "總譜四級可彈部分；伴奏為同一總譜的精確差集。",
   "source_file": "data.json",
-  "source_sha256": "c647d813e8be57d92cf18544eeac3b3baa9ab76ffb8f7817f18084f3982263b8",
+  "source_sha256": "bd781581602a85d05202c3b66b31239a20488ad39f5e68f7d3efce3a3307513d",
   "method": "Each distinct physical attack counts once. Per-bar KPS = keys / actual bar seconds; backing, releases and continued ties do not count. Whole mean includes the declared track tail.",
   "focus_bars": [
     19,
@@ -22,20 +22,37 @@
   "duration": 248.72727272727272,
   "levels": {
     "easy": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 7.58,
+        "band": "Lv.1 入門 (Beginner)",
+        "mean": 5.97,
+        "peak8": 8.0,
+        "peak1": 12.0,
+        "keys": 371,
+        "onsets": 371,
+        "chords": 0,
+        "max_chord": 1,
+        "chord_ratio": 0.0,
+        "min_chord_gap_sec": null,
+        "dense_chord_pairs_under_3s": 0,
+        "easy_policy_ideal": true,
+        "easy_policy_pass": true
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 57,
-        "keys": 471,
+        "keys": 371,
         "distinct_onsets": 371,
         "seconds": 248.7272727272727,
-        "mean_kps": 1.8936403508771933,
-        "keys_per_min": 113.61842105263159,
-        "min": 0.4583333333333333,
-        "max": 2.2916666666666665,
-        "span": 1.8333333333333333,
+        "mean_kps": 1.4915935672514622,
+        "keys_per_min": 89.49561403508773,
+        "min": 0.22916666666666705,
+        "max": 1.8333333333333333,
+        "span": 1.6041666666666663,
         "min_bars": [
-          1,
-          2
+          57
         ],
         "max_bars": [
           7,
@@ -70,33 +87,30 @@
           55,
           56
         ],
-        "p10": 1.375,
+        "p10": 0.9166666666666666,
         "p25": 1.375,
-        "p50": 2.2916666666666665,
-        "p75": 2.2916666666666665,
-        "p90": 2.2916666666666665,
-        "p90_minus_p10": 0.9166666666666665,
-        "max_chord": 2
+        "p50": 1.8333333333333333,
+        "p75": 1.8333333333333333,
+        "p90": 1.8333333333333333,
+        "p90_minus_p10": 0.9166666666666666,
+        "max_chord": 1
       },
       "editable": {
         "first_bar": 7,
         "last_bar": 56,
-        "keys": 441,
+        "keys": 350,
         "distinct_onsets": 350,
         "seconds": 218.18181818181816,
-        "mean_kps": 2.02125,
-        "keys_per_min": 121.27500000000002,
-        "min": 1.375,
-        "max": 2.2916666666666665,
-        "span": 0.9166666666666665,
+        "mean_kps": 1.6041666666666667,
+        "keys_per_min": 96.25000000000001,
+        "min": 0.9166666666666666,
+        "max": 1.8333333333333333,
+        "span": 0.9166666666666666,
         "min_bars": [
           16,
           23,
           24,
-          25,
-          26,
           39,
-          48,
           52
         ],
         "max_bars": [
@@ -132,24 +146,24 @@
           55,
           56
         ],
-        "p10": 1.375,
-        "p25": 1.6614583333333335,
-        "p50": 2.2916666666666665,
-        "p75": 2.2916666666666665,
-        "p90": 2.2916666666666665,
-        "p90_minus_p10": 0.9166666666666665,
-        "max_chord": 2
+        "p10": 1.1229166666666668,
+        "p25": 1.375,
+        "p50": 1.8333333333333333,
+        "p75": 1.8333333333333333,
+        "p90": 1.8333333333333333,
+        "p90_minus_p10": 0.7104166666666665,
+        "max_chord": 1
       },
       "bars_19_22": {
         "first_bar": 19,
         "last_bar": 22,
-        "keys": 40,
+        "keys": 32,
         "distinct_onsets": 32,
         "seconds": 17.454545454545453,
-        "mean_kps": 2.291666666666667,
-        "keys_per_min": 137.5,
-        "min": 2.2916666666666665,
-        "max": 2.2916666666666665,
+        "mean_kps": 1.8333333333333335,
+        "keys_per_min": 110.00000000000001,
+        "min": 1.8333333333333333,
+        "max": 1.8333333333333333,
         "span": 0.0,
         "min_bars": [
           19,
@@ -163,52 +177,52 @@
           21,
           22
         ],
-        "p10": 2.2916666666666665,
-        "p25": 2.2916666666666665,
-        "p50": 2.2916666666666665,
-        "p75": 2.2916666666666665,
-        "p90": 2.2916666666666665,
+        "p10": 1.8333333333333333,
+        "p25": 1.8333333333333333,
+        "p50": 1.8333333333333333,
+        "p75": 1.8333333333333333,
+        "p90": 1.8333333333333333,
         "p90_minus_p10": 0.0,
-        "max_chord": 2
+        "max_chord": 1
       },
       "rolling_peak": {
         "1": {
           "window_seconds": 1.0,
-          "keys": 4,
-          "kps": 4.0,
+          "keys": 3,
+          "kps": 3.0,
           "representative_start_seconds": 43.36363636363637,
           "representative_end_seconds": 44.36363636363637
         },
         "2": {
           "window_seconds": 2.0,
-          "keys": 6,
-          "kps": 3.0,
+          "keys": 5,
+          "kps": 2.5,
           "representative_start_seconds": 43.36363636363637,
           "representative_end_seconds": 45.36363636363637
         },
         "4": {
           "window_seconds": 4.0,
-          "keys": 10,
-          "kps": 2.5,
+          "keys": 8,
+          "kps": 2.0,
           "representative_start_seconds": 26.181818181818183,
           "representative_end_seconds": 30.181818181818183
         }
       },
-      "backing_keys": 1459,
+      "backing_keys": 1559,
       "master_attributes_identical": true,
-      "note_sha256": "0c92dcfcfc1a5eaf1987fa85b63e0cb78028a3cfca44bbc514e962af56844d91",
-      "master_ids_sha256": "396128ff45cb4df399acbb84be1f817fdf71b98c8b1a8493aa910aa3c844b171",
+      "note_sha256": "61d484e73e042441a59f48b22072881101506067237fc77901d3d50a64c61515",
+      "master_ids_sha256": "b23b9f5959ba01cdcb6518e86b43e79055c6c213b2a946eaf2ab05fd3fc70291",
       "bars_13_15": {
         "first_bar": 13,
         "last_bar": 15,
-        "keys": 27,
+        "keys": 22,
         "distinct_onsets": 22,
         "seconds": 13.09090909090909,
-        "mean_kps": 2.0625,
-        "keys_per_min": 123.75000000000001,
-        "min": 1.6041666666666667,
-        "max": 2.2916666666666665,
-        "span": 0.6874999999999998,
+        "mean_kps": 1.6805555555555556,
+        "keys_per_min": 100.83333333333334,
+        "min": 1.375,
+        "max": 1.8333333333333333,
+        "span": 0.45833333333333326,
         "min_bars": [
           15
         ],
@@ -216,41 +230,60 @@
           13,
           14
         ],
-        "p10": 1.7416666666666667,
-        "p25": 1.9479166666666665,
-        "p50": 2.2916666666666665,
-        "p75": 2.2916666666666665,
-        "p90": 2.2916666666666665,
-        "p90_minus_p10": 0.5499999999999998,
-        "max_chord": 2
+        "p10": 1.4666666666666666,
+        "p25": 1.6041666666666665,
+        "p50": 1.8333333333333333,
+        "p75": 1.8333333333333333,
+        "p90": 1.8333333333333333,
+        "p90_minus_p10": 0.3666666666666667,
+        "max_chord": 1
       },
       "bars_46_48": {
         "first_bar": 46,
         "last_bar": 48,
-        "keys": 23,
+        "keys": 20,
         "distinct_onsets": 20,
         "seconds": 13.09090909090909,
-        "mean_kps": 1.7569444444444446,
-        "keys_per_min": 105.41666666666667,
+        "mean_kps": 1.527777777777778,
+        "keys_per_min": 91.66666666666667,
         "min": 1.375,
-        "max": 2.2916666666666665,
-        "span": 0.9166666666666665,
+        "max": 1.8333333333333333,
+        "span": 0.45833333333333326,
         "min_bars": [
+          47,
           48
         ],
         "max_bars": [
           46
         ],
-        "p10": 1.4208333333333334,
-        "p25": 1.4895833333333335,
-        "p50": 1.6041666666666667,
-        "p75": 1.9479166666666665,
-        "p90": 2.154166666666667,
-        "p90_minus_p10": 0.7333333333333334,
-        "max_chord": 2
+        "p10": 1.375,
+        "p25": 1.375,
+        "p50": 1.375,
+        "p75": 1.6041666666666665,
+        "p90": 1.7416666666666667,
+        "p90_minus_p10": 0.3666666666666667,
+        "max_chord": 1
       }
     },
     "normal": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 38.54,
+        "band": "Lv.3 進階 (Normal)",
+        "mean": 30.52,
+        "peak8": 42.5,
+        "peak1": 56.0,
+        "keys": 818,
+        "onsets": 548,
+        "chords": 270,
+        "max_chord": 2,
+        "chord_ratio": 0.4927,
+        "min_chord_gap_sec": 0.273,
+        "dense_chord_pairs_under_3s": 269,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 57,
@@ -421,6 +454,24 @@
       }
     },
     "hard": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 105.51,
+        "band": "Lv.5 大師 (Extreme)",
+        "mean": 79.48,
+        "peak8": 124.5,
+        "peak1": 148.0,
+        "keys": 1386,
+        "onsets": 712,
+        "chords": 459,
+        "max_chord": 3,
+        "chord_ratio": 0.6447,
+        "min_chord_gap_sec": 0.273,
+        "dense_chord_pairs_under_3s": 458,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 57,
@@ -579,6 +630,24 @@
       }
     },
     "extreme": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 216.72,
+        "band": "Lv.5 大師 (Extreme)",
+        "mean": 139.49,
+        "peak8": 284.5,
+        "peak1": 316.0,
+        "keys": 1930,
+        "onsets": 851,
+        "chords": 609,
+        "max_chord": 4,
+        "chord_ratio": 0.7156,
+        "min_chord_gap_sec": 0.136,
+        "dense_chord_pairs_under_3s": 608,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 57,
@@ -736,194 +805,6 @@
         "p90": 7.333333333333334,
         "p90_minus_p10": 1.283333333333334,
         "max_chord": 4
-      }
-    }
-  },
-  "smoothing": {
-    "status": "applied and verified against original candidate IDs",
-    "baseline_proposal_sha256": "6ca1b332899c0913dc522c299b8708248a7648c8b5fffa24d93b435939adfeff",
-    "levels": {
-      "normal": {
-        "before": {
-          "editable_range_kps": [
-            1.8333333333333335,
-            7.333333333333334
-          ],
-          "max_adjacent_kps_change": 5.5,
-          "bars_19_22": [
-            32,
-            32,
-            32,
-            32
-          ],
-          "bars_19_22_kps": 7.333333333333334
-        },
-        "applied": {
-          "editable_range_kps": [
-            2.75,
-            4.583333333333334
-          ],
-          "max_adjacent_kps_change": 1.375,
-          "bars_19_22": [
-            20,
-            20,
-            20,
-            20
-          ],
-          "bars_19_22_kps": 4.583333333333334
-        },
-        "exchanged": 108,
-        "total": 818,
-        "before_keys_by_bar": [
-          4,
-          4,
-          8,
-          8,
-          8,
-          8,
-          12,
-          12,
-          12,
-          12,
-          20,
-          20,
-          20,
-          20,
-          9,
-          8,
-          9,
-          10,
-          32,
-          32,
-          32,
-          32,
-          8,
-          8,
-          8,
-          8,
-          20,
-          20,
-          20,
-          20,
-          20,
-          20,
-          20,
-          20,
-          24,
-          24,
-          24,
-          23,
-          8,
-          10,
-          9,
-          10,
-          16,
-          12,
-          16,
-          14,
-          9,
-          8,
-          10,
-          9,
-          10,
-          8,
-          12,
-          12,
-          12,
-          12,
-          2
-        ]
-      },
-      "hard": {
-        "before": {
-          "editable_range_kps": [
-            2.75,
-            13.520833333333334
-          ],
-          "max_adjacent_kps_change": 5.5,
-          "bars_19_22": [
-            37,
-            38,
-            59,
-            58
-          ],
-          "bars_19_22_kps": 11.0
-        },
-        "applied": {
-          "editable_range_kps": [
-            3.666666666666667,
-            8.479166666666668
-          ],
-          "max_adjacent_kps_change": 2.0625,
-          "bars_19_22": [
-            31,
-            31,
-            37,
-            36
-          ],
-          "bars_19_22_kps": 7.734375000000001
-        },
-        "exchanged": 155,
-        "total": 1386,
-        "before_keys_by_bar": [
-          4,
-          4,
-          8,
-          8,
-          12,
-          12,
-          16,
-          15,
-          20,
-          20,
-          28,
-          28,
-          36,
-          36,
-          25,
-          24,
-          14,
-          14,
-          37,
-          38,
-          59,
-          58,
-          36,
-          36,
-          12,
-          12,
-          24,
-          24,
-          35,
-          36,
-          36,
-          34,
-          36,
-          35,
-          39,
-          40,
-          44,
-          43,
-          28,
-          29,
-          13,
-          16,
-          21,
-          18,
-          28,
-          22,
-          21,
-          18,
-          15,
-          13,
-          16,
-          13,
-          18,
-          16,
-          20,
-          20,
-          3
-        ]
       }
     }
   }

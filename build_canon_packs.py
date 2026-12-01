@@ -23,14 +23,14 @@ def make(book,slug,title):
         grades[level]=dict(ppq=Q,tempoBpm=c['bpm'],endTick=end,tracks=tracks,practiceTracks=[0],hand='both',handLabel='雙手',sourceStartSec=0,
                            title=title,grade=level,songId=slug,sourceLabel=c['sourceLabel'],description=c['description'],
                            symbolicBacking=True,keyFifths=c['keyFifths'],duration=c['duration'])
-        if slug=='furElise':
+        if slug in ('furElise','flyMoon'):
             grades[level]['keyBindings']=c.get('keyboard',book['keyboard'])
             grades[level]['meter']=[c['beatsPerBar'],c['beatType']]
     return grades
 
 def build():
-    sources=[('canonMutopia','data.json'),('canonFull','recording.json'),('furElise','elise.json')]
-    titles={'canonMutopia':'Canon in D · Mutopia D 調總譜','canonFull':'Canon in D (Short ver)','furElise':'Für Elise · A 小調全譜'}
+    sources=[('canonMutopia','data.json'),('canonFull','recording.json'),('furElise','elise.json'),('flyMoon','moon.json')]
+    titles={'canonMutopia':'Canon in D · Mutopia D 調總譜','canonFull':'Canon in D (Short ver)','furElise':'Für Elise · A 小調全譜','flyMoon':'Fly Me To The Moon · 真實鋼琴校對版'}
     books={k:json.loads((IN/n).read_bytes()) for k,n in sources}
     packs={k:make(d,k,titles[k]) for k,d in books.items()}
     for k,p in packs.items():

@@ -1,11 +1,11 @@
 {
-  "analysis_version": 3,
+  "analysis_version": 4,
   "song_id": "recording",
   "title": "Canon in D · Short ver",
   "edition": "7961 錄音配譜 · 實際 F 大調",
   "notice": "Easy 保留本機 192 音原譜；較高級新增錄音辨音候選，唔係官方全譜或已逐音定稿。Extreme 代表此候選集合嘅最高級，唔等於完整原作。",
   "source_file": "recording.json",
-  "source_sha256": "4f23a5e0a7dab2af12d323788d12f096f50da62c091284d6e48ee94d4e3d5295",
+  "source_sha256": "8ee5bc99460b47ea77314081eedaf4e8f59fffaa573801821a9acac604762c8f",
   "method": "Each distinct physical attack counts once. Per-bar KPS = keys / actual bar seconds; backing, releases and continued ties do not count. Whole mean includes the declared track tail.",
   "focus_bars": [
     19,
@@ -22,14 +22,32 @@
   "duration": 163.264,
   "levels": {
     "easy": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 9.03,
+        "band": "Lv.1 入門 (Beginner)",
+        "mean": 4.51,
+        "peak8": 12.5,
+        "peak1": 16.0,
+        "keys": 184,
+        "onsets": 184,
+        "chords": 0,
+        "max_chord": 1,
+        "chord_ratio": 0.0,
+        "min_chord_gap_sec": null,
+        "dense_chord_pairs_under_3s": 0,
+        "easy_policy_ideal": true,
+        "easy_policy_pass": true
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 34,
-        "keys": 192,
+        "keys": 184,
         "distinct_onsets": 184,
         "seconds": 163.26399999999998,
-        "mean_kps": 1.1760094080752648,
-        "keys_per_min": 70.56056448451588,
+        "mean_kps": 1.1270090160721287,
+        "keys_per_min": 67.62054096432772,
         "min": 0.0,
         "max": 2.9166666666666665,
         "span": 2.9166666666666665,
@@ -41,38 +59,40 @@
           33
         ],
         "p10": 0.4166666666666667,
-        "p25": 0.8333333333333334,
+        "p25": 0.4166666666666667,
         "p50": 0.8333333333333334,
         "p75": 1.4583333333333333,
         "p90": 2.2916666666666665,
         "p90_minus_p10": 1.8749999999999998,
-        "max_chord": 2
+        "max_chord": 1
       },
       "editable": {
         "first_bar": 7,
         "last_bar": 33,
-        "keys": 179,
+        "keys": 173,
         "distinct_onsets": 173,
         "seconds": 129.6,
-        "mean_kps": 1.3811728395061729,
-        "keys_per_min": 82.87037037037038,
-        "min": 0.625,
+        "mean_kps": 1.3348765432098766,
+        "keys_per_min": 80.0925925925926,
+        "min": 0.4166666666666667,
         "max": 2.9166666666666665,
-        "span": 2.2916666666666665,
+        "span": 2.5,
         "min_bars": [
-          17
+          7,
+          8,
+          9
         ],
         "max_bars": [
           32,
           33
         ],
-        "p10": 0.8333333333333334,
+        "p10": 0.5416666666666667,
         "p25": 0.8333333333333334,
         "p50": 1.25,
         "p75": 1.6666666666666667,
         "p90": 2.2916666666666665,
-        "p90_minus_p10": 1.458333333333333,
-        "max_chord": 2
+        "p90_minus_p10": 1.7499999999999998,
+        "max_chord": 1
       },
       "bars_19_22": {
         "first_bar": 19,
@@ -124,10 +144,10 @@
           "representative_end_seconds": 153.4
         }
       },
-      "backing_keys": 248,
+      "backing_keys": 252,
       "master_attributes_identical": true,
-      "note_sha256": "cead664e657b4f91a3583b11e9b678b8cb913887acd01b7b3e0a0660a32180fa",
-      "master_ids_sha256": "449796a14fe2edf5d7f4b06440b5b347be7c8626a28b36adbe2236c98af86ef6",
+      "note_sha256": "2a18c3f5d33aa7e621db744ba28c3712c3e4ccbfa40f29f5eede472e88a9816e",
+      "master_ids_sha256": "843cf7ff97408679892553af426922730daac6ddf26fcc4da25f554efef892d4",
       "bars_13_15": {
         "first_bar": 13,
         "last_bar": 15,
@@ -159,6 +179,24 @@
       }
     },
     "normal": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 22.9,
+        "band": "Lv.2 簡易 (Easy)",
+        "mean": 12.5,
+        "peak8": 27.0,
+        "peak1": 48.0,
+        "keys": 258,
+        "onsets": 195,
+        "chords": 63,
+        "max_chord": 2,
+        "chord_ratio": 0.3231,
+        "min_chord_gap_sec": 0.6,
+        "dense_chord_pairs_under_3s": 48,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 34,
@@ -262,10 +300,10 @@
           "representative_end_seconds": 154.9
         }
       },
-      "backing_keys": 182,
+      "backing_keys": 178,
       "master_attributes_identical": true,
       "note_sha256": "d8c29392273703d1ec6db9a722a14fdb12686cea32d105c4885e5c28843caeca",
-      "master_ids_sha256": "ce449460bbaff38ea08613465c93a62d66b51c18e3fbc67d53c63dc0ebc12481",
+      "master_ids_sha256": "279c8b1c17fb0ad224f21e911773123a922d4a197ac8f12a0e0e5632bd1f8138",
       "bars_13_15": {
         "first_bar": 13,
         "last_bar": 15,
@@ -293,17 +331,35 @@
       }
     },
     "hard": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 54.43,
+        "band": "Lv.3 進階 (Normal)",
+        "mean": 29.82,
+        "peak8": 61.5,
+        "peak1": 120.0,
+        "keys": 393,
+        "onsets": 228,
+        "chords": 124,
+        "max_chord": 3,
+        "chord_ratio": 0.5439,
+        "min_chord_gap_sec": 0.6,
+        "dense_chord_pairs_under_3s": 123,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 34,
-        "keys": 395,
-        "distinct_onsets": 229,
+        "keys": 393,
+        "distinct_onsets": 228,
         "seconds": 163.26399999999998,
-        "mean_kps": 2.4193943551548416,
-        "keys_per_min": 145.1636613092905,
-        "min": 0.6167763157894737,
+        "mean_kps": 2.4071442571540573,
+        "keys_per_min": 144.42865542924346,
+        "min": 0.20559210526315788,
         "max": 4.375,
-        "span": 3.7582236842105265,
+        "span": 4.1694078947368425,
         "min_bars": [
           34
         ],
@@ -392,10 +448,10 @@
           "representative_end_seconds": 154.9
         }
       },
-      "backing_keys": 45,
+      "backing_keys": 43,
       "master_attributes_identical": true,
-      "note_sha256": "16e136a61488759c72dd18d3c2bb11a9123d46bd22052b6fcdfb0e178a75ffd9",
-      "master_ids_sha256": "b343e18443d22a716f69a08662c14059bd9be7322280037d958fa3f9591465cd",
+      "note_sha256": "b831778d81f4cc209ee8a78e10226f7533913ec0e4c322525b25de506fabb51f",
+      "master_ids_sha256": "e1e3e20ed2d955bff8f9562e6850b736c44616570ab0ff88fd49394915dcc242",
       "bars_13_15": {
         "first_bar": 13,
         "last_bar": 15,
@@ -424,19 +480,37 @@
       }
     },
     "extreme": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 60.64,
+        "band": "Lv.4 困難 (Hard)",
+        "mean": 35.28,
+        "peak8": 68.0,
+        "peak1": 128.0,
+        "keys": 436,
+        "onsets": 241,
+        "chords": 139,
+        "max_chord": 3,
+        "chord_ratio": 0.5768,
+        "min_chord_gap_sec": 0.3,
+        "dense_chord_pairs_under_3s": 138,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
       "whole": {
         "first_bar": 1,
         "last_bar": 34,
-        "keys": 440,
-        "distinct_onsets": 244,
+        "keys": 436,
+        "distinct_onsets": 241,
         "seconds": 163.26399999999998,
-        "mean_kps": 2.695021560172482,
-        "keys_per_min": 161.7012936103489,
-        "min": 1.0416666666666667,
+        "mean_kps": 2.670521364170914,
+        "keys_per_min": 160.23128185025482,
+        "min": 0.41118421052631576,
         "max": 5.208333333333333,
-        "span": 4.166666666666666,
+        "span": 4.797149122807017,
         "min_bars": [
-          1
+          34
         ],
         "max_bars": [
           33
@@ -525,8 +599,8 @@
       },
       "backing_keys": 0,
       "master_attributes_identical": true,
-      "note_sha256": "d77f471bca159ad4deb2a688c96b5c1d803533b344705abda4e7d0c7edbc6c12",
-      "master_ids_sha256": "dc24eb8d88f368400a72b89b385b6533ab0a8c602f4433fa7e81fb56f8cb1db2",
+      "note_sha256": "4a30d03f6bf53ef2c03b075e6fa649e3921e45ad0cc9d1d33754f6e660c50c41",
+      "master_ids_sha256": "cbb9965e288efdc24096f5e771b3b55bfa8541b6a445db6fbe3bc120f4b41d82",
       "bars_13_15": {
         "first_bar": 13,
         "last_bar": 15,

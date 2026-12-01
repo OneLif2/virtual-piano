@@ -128,7 +128,8 @@ const qs=new URLSearchParams(location.search), levels=['easy','normal','hard','e
 const songs={
  reference:{title:'Canon in D · Mutopia D 調總譜',subtitle:'D 大調 · 4:08.7',file:'data.json',report:'reference'},
  recording:{title:'Canon in D (Short ver)',subtitle:'7961 錄音配譜 · F 大調 · 2:43.2',file:'recording.json',report:'recording'},
- elise:{title:'Für Elise · 給愛麗絲',subtitle:'A 小調 · 雙手全譜',file:'elise.json',report:'elise'}
+ elise:{title:'Für Elise · 給愛麗絲',subtitle:'A 小調 · 雙手全譜',file:'elise.json',report:'elise'},
+ moon:{title:'Fly Me to the Moon',subtitle:'7697 本機鍵譜＋錄音辨音候選',file:'moon.json',report:'moon'}
 };
 const picked=qs.get('song')??qs.get('source');
 const songInfo=()=>songs[$('source').value]??songs.reference;
@@ -203,8 +204,118 @@ function headModeUI(){
  $('headMode').setAttribute('aria-pressed',String(pcHeads));
  $('headMode').textContent=pcHeads?'PC 符頭：開':'PC 符頭：關';
 }
-$('headMode').onclick=()=>{pcHeads=!pcHeads;headModeUI();try{localStorage.setItem(headPref,pcHeads?'on':'off');}catch{}};
+$('headMode').onclick=()=>{pcHeads=!pcHeads;headModeUI();buildHorizCue();if(chart)updateHorizCue(position());try{localStorage.setItem(headPref,pcHeads?'on':'off');}catch{}};
 headModeUI();
+// Synchronized horizontal single-line cue strip driven by the same chart + audio clock.
+const horizPref='canon-studio.horiz-cue';let horizOn=true;
+try{horizOn=localStorage.getItem(horizPref)!=='off';}catch{}
+const HORIZ_PX_PER_SEC=118;
+let horizItems=[],horizLanes=1,horizLastSec=-1;
+function horizToggleUI(){
+ const btn=$('horizToggle'),box=$('staffHorizCue');
+ if(btn){btn.setAttribute('aria-pressed',String(horizOn));btn.textContent=horizOn?'橫向提示：開':'橫向提示：關';}
+ if(box)box.hidden=!horizOn;
+}
+if($('horizToggle'))$('horizToggle').onclick=()=>{
+ horizOn=!horizOn;horizToggleUI();
+ if(horizOn&&chart){buildHorizCue();updateHorizCue(position());}
+ try{localStorage.setItem(horizPref,horizOn?'on':'off');}catch{}
+};
+horizToggleUI();
+function buildHorizCue(){
+ const track=$('staffHorizTrack'),lane=$('staffHorizLane');
+ if(!track||!lane||!chart){horizItems=[];return;}
+ track.replaceChildren();horizItems=[];horizLastSec=-1;
+ if(!horizOn)return;
+ const frag=document.createDocumentFragment();
+ const barSec=B()*60/chart.bpm;
+ for(let m=0;m<chart.measures;m++){
+  const el=document.createElement('div');el.className='sh-bar';el.style.left=(m*barSec*HORIZ_PX_PER_SEC).toFixed(1)+'px';
+  const lbl=document.createElement('span');lbl.textContent='m.'+(m+1);el.append(lbl);frag.append(el);
+ }
+ // Group simultaneous attacks and sort highest pitch on lane 0 (top), lowest at bottom.
+ const byTime=new Map();
+ for(const n of notes){
+  const k=Math.round(n.time*1000);
+  if(!byTime.has(k))byTime.set(k,[]);
+  byTime.get(k).push(n);
+ }
+ const groups=[...byTime.values()].sort((a,b)=>a[0].time-b[0].time);
+ let maxLanes=1;
+ for(const g of groups){g.sort((a,b)=>b.midi-a.midi);if(g.length>maxLanes)maxLanes=g.length;}
+ horizLanes=Math.min(4,Math.max(1,maxLanes));
+ lane.dataset.lanes=String(horizLanes);
+ const laneH=lane.clientHeight||(horizLanes===1?52:horizLanes===2?74:horizLanes===3?96:118);
+ const rowPitch=horizLanes===1?0:Math.min(22,(laneH-18)/Math.max(1,horizLanes-1));
+ const blockH=rowPitch*(horizLanes-1);
+ const topBase=(laneH-blockH)/2;
+ const nextStartByLane=new Map();
+ const flat=[];
+ for(const g of groups){
+  for(let r=0;r<g.length;r++){
+   const row=Math.min(horizLanes-1,r);
+   flat.push({n:g[r],row});
+  }
+ }
+ // Compute non-overlapping sustain tails per lane.
+ for(let i=flat.length-1;i>=0;i--){
+  const item=flat[i];
+  item.nextStart=nextStartByLane.has(item.row)?nextStartByLane.get(item.row):Infinity;
+  nextStartByLane.set(item.row,item.n.time);
+ }
+ const keyByMidi=new Map(kb.map(k=>[k.midi,k.key]));
+ for(const {n,row,nextStart} of flat){
+  const el=document.createElement('div');
+  el.className='sh-note'+(n.staff==='bass'?' bass':'');
+  const x=n.time*HORIZ_PX_PER_SEC;
+  const y=topBase+row*rowPitch;
+  el.style.left=x.toFixed(1)+'px';
+  el.style.top=y.toFixed(1)+'px';
+  const label=pcHeads?(keyByMidi.get(n.midi)??pitch(n.midi)):pitch(n.midi);
+  const keySpan=document.createElement('span');keySpan.className='sh-key';keySpan.textContent=label;
+  el.append(keySpan);
+  const beatLen=n.beats??(n.duration*chart.bpm/60);
+  if(beatLen>=0.95){
+   const endCap=Math.min(n.time+n.duration,nextStart-0.06);
+   const tailPx=Math.max(0,(endCap-n.time)*HORIZ_PX_PER_SEC-16);
+   if(tailPx>=8){
+    const tail=document.createElement('span');tail.className='sh-tail';
+    tail.style.left='16px';tail.style.width=tailPx.toFixed(1)+'px';
+    el.append(tail);
+   }
+  }
+  frag.append(el);
+  horizItems.push({el,start:n.time,end:n.time+n.duration,label});
+ }
+ track.append(frag);
+}
+function updateHorizCue(t){
+ if(!horizOn||!chart)return;
+ const track=$('staffHorizTrack'),lane=$('staffHorizLane'),meta=$('staffHorizMeta');
+ if(!track||!lane)return;
+ const anchorX=(lane.clientWidth||720)*0.22;
+ track.style.transform=`translate3d(${(anchorX-t*HORIZ_PX_PER_SEC).toFixed(1)}px,0,0)`;
+ const activeLabels=[];
+ for(let i=0;i<horizItems.length;i++){
+  const it=horizItems[i];
+  const now=t>=it.start-0.015&&t<it.end;
+  const done=t>=it.end;
+  if(now!==it.wasNow){it.el.classList.toggle('is-now',now);it.wasNow=now;}
+  if(done!==it.wasDone){it.el.classList.toggle('is-done',done);it.wasDone=done;}
+  if(now)activeLabels.push(it.label);
+ }
+ if(meta){
+  const nextItem=horizItems.find(it=>it.start>t+0.015);
+  meta.textContent=activeLabels.length?('當前：'+activeLabels.join(' + ')+(nextItem?'  →  下一組：'+nextItem.label:'')):(nextItem?('下一組：'+nextItem.label+'（'+clock(nextItem.start)+'）'):'長線＝長按時值 · 點按軌道可直接跳轉時間');
+ }
+}
+if($('staffHorizLane'))$('staffHorizLane').addEventListener('click',e=>{
+ if(!chart)return;
+ const rect=e.currentTarget.getBoundingClientRect();
+ const anchorX=rect.width*0.22;
+ const dx=(e.clientX-rect.left)-anchorX;
+ seek(position()+dx/HORIZ_PX_PER_SEC,playing);
+});
 function engravePage(p){
  const geometry=[],partsById=new Map(),heads=[];
  const register=(id,node,from=-Infinity,to=Infinity)=>{
@@ -442,6 +553,7 @@ function update(t){
  for(const m of demoKeys)if(!activeSet.has(m))keyButtons.get(m)?.classList.add('demo-active');activeSet=demoKeys;
  $('elapsed').textContent=clock(t);$('scrub').value=t;$('loc').textContent='第 '+(g?.system??'—')+' 行 · 小節 '+(bm+1)+' / '+chart.measures;
  $('target').textContent=midis.size?[...midis].map(m=>pitch(m)+' '+(kb.find(k=>k.midi===m)?.key??'觸')).join(' · '):'—';
+ updateHorizCue(t);
 }
 // Engraving and prompts use only notes (the player's grade); the transport
 // merges those targets with the exact complement from the same D score.
@@ -457,21 +569,53 @@ function arrangement(c){
  if(ref&&(known.size!==full.length||($('level').value==='extreme'&&ids.length)))throw Error('所選歌曲聲部不完整');
  return q.sort((a,b)=>a.n.time-b.n.time||a.n.midi-b.n.midi);
 }
+const IS_LOCAL_HOST=['127.0.0.1','localhost'].includes(location.hostname);
+let moonAudioOn=IS_LOCAL_HOST,moonAudioBuf=null,moonAudioLoad=null,moonAudioUnavailable=!IS_LOCAL_HOST,moonAudioSrc=null;
+function useMoonRecording(){return IS_LOCAL_HOST&&$('source').value==='moon'&&moonAudioOn&&!moonAudioUnavailable;}
+function ensureMoonAudio(){
+ if(moonAudioBuf)return Promise.resolve(moonAudioBuf);
+ if(moonAudioUnavailable)return Promise.resolve(null);
+ if(!moonAudioLoad){
+  moonAudioLoad=fetch('../media/fly-moon-original.m4a',{credentials:'omit'}).then(r=>{
+   if(!r.ok)throw Error('HTTP '+r.status);
+   return r.arrayBuffer();
+  }).then(ab=>ac.decodeAudioData(ab)).then(buf=>{moonAudioBuf=buf;return buf;}).catch(()=>{
+   moonAudioUnavailable=true;moonAudioLoad=null;showArrangement();return null;
+  });
+ }
+ return moonAudioLoad;
+}
+function stopMoonAudio(){
+ if(!moonAudioSrc)return;
+ const s=moonAudioSrc;moonAudioSrc=null;
+ try{s.gain.gain.cancelScheduledValues(ac.currentTime);s.gain.gain.setTargetAtTime(0,ac.currentTime,.006);s.src.stop(ac.currentTime+.03);}catch{}
+}
 function showArrangement(){
- const ref=!!chart&&Array.isArray(chart.backingNoteIds),btn=$('backingToggle');
+ const ref=!!chart&&Array.isArray(chart.backingNoteIds),btn=$('backingToggle'),mbtn=$('moonAudioToggle');
  $('arrangement').hidden=!ref;$('along').hidden=!ref;
  $('partCounts').textContent=ref?`演奏 ${notes.length.toLocaleString()} 音 · 伴奏 ${backingCount.toLocaleString()} 音 · ${(notes.length/chart.duration).toFixed(2)} 鍵/秒`:'';
  btn.disabled=!backingCount;btn.textContent=backingCount?(backingOn?'伴奏：開':'伴奏：關'):'全譜 · 無伴奏';
  btn.setAttribute('aria-pressed',String(!!backingCount&&backingOn));
+ if(mbtn){
+  const showMoon=$('source').value==='moon'&&!moonAudioUnavailable;
+  mbtn.hidden=!showMoon;
+  mbtn.textContent=moonAudioOn?'原曲錄音：開':'原曲錄音：關';
+  mbtn.setAttribute('aria-pressed',String(showMoon&&moonAudioOn));
+ }
 }
+if($('moonAudioToggle'))$('moonAudioToggle').onclick=()=>{
+ moonAudioOn=!moonAudioOn;
+ const was=playing;if(was)pause();showArrangement();if(was)start();
+};
 $('backingToggle').onclick=()=>{if(!backingCount)return;backingOn=!backingOn;
- if(mix?.backing)mix.backing.gain.setTargetAtTime(backingOn?BACKING_GAIN:0,ac.currentTime,.008);showArrangement();};
+ if(mix?.backing)mix.backing.gain.setTargetAtTime((backingOn&&!useMoonRecording())?BACKING_GAIN:0,ac.currentTime,.008);showArrangement();};
 function makeMix(){
  const bus=ac.createGain();bus.connect((!synthOnly&&window.NocturnePiano?.output(ac))||ac.destination);
  const lane=v=>{const g=ac.createGain();g.gain.value=v;g.connect(bus);return g;};
- return {bus,player:mode==='demo'?lane(1):null,backing:backingCount?lane(backingOn?BACKING_GAIN:0):null};
+ return {bus,player:mode==='demo'?lane(1):null,backing:backingCount?lane((backingOn&&!useMoonRecording())?BACKING_GAIN:0):null};
 }
 function silence(){
+ stopMoonAudio();
  // Master gate for *this run only*: stop future attacks and discard old
  // release tails on seek/grade switch without cutting user's manual notes.
  const old=mix;mix=null;if(old){const now=ac.currentTime;old.bus.gain.cancelScheduledValues(now);
@@ -496,24 +640,30 @@ function pump(){if(!playing)return;
 function frame(){if(!playing)return;const t=position();if(t>=chart.duration){finish();return;}update(t);raf=requestAnimationFrame(frame);}
 async function start(){if(!chart||playing||starting)return;const mark=++token;starting=true;buttons();
  try{await engine();if(token!==mark||!chart)return;
+  const recBuf=useMoonRecording()?await ensureMoonAudio():null;
+  if(token!==mark||!chart)return;
   if(paused>=chart.duration-.015)paused=0;startPos=paused;startAt=ac.currentTime+.035;next=queue.findIndex(e=>e.n.time>=paused-.000001);if(next<0)next=queue.length;
   mix=makeMix();eventCount=0;byPart={player:0,backing:0};lastEvent=null;
+  if(recBuf&&useMoonRecording()&&startPos<recBuf.duration){
+   const src=ac.createBufferSource(),g=ac.createGain();src.buffer=recBuf;g.gain.value=.68;
+   src.connect(g).connect(mix.bus);src.start(startAt,startPos);moonAudioSrc={src,gain:g};
+  }
   for(let i=0;i<next;i++){const e=queue[i],n=e.n;if(n.time+n.duration>paused)scheduleOne(e,startAt,startAt+n.time+n.duration-paused,paused-n.time);}
-  starting=false;playing=true;buttons();status(mode==='along'?'跟彈中 · 譜上提示音請自己彈':'示範中 · 游標、琴鍵及伴奏共用音訊時鐘');pump();timer=setInterval(pump,25);frame();
+  starting=false;playing=true;buttons();status(mode==='along'?'跟彈中 · 譜上提示音請自己彈':(recBuf&&useMoonRecording()?'示範中 · 原曲錄音、游標、橫向提示及琴鍵共用音訊時鐘':'示範中 · 游標、橫向提示、琴鍵及伴奏共用音訊時鐘'));pump();timer=setInterval(pump,25);frame();
  }catch(e){if(mark!==token)return;pause();status('示範未能開始：'+safe(e),true);}}
 function seek(t,resume=playing){pause();paused=Math.min(chart.duration,Math.max(0,t));update(paused);if(resume)start();}
 function apply(){
  pause();stopManual();const c=data.charts[$('level').value];if(!c||!(c.bpm>0)||!c.notes?.length)throw Error('此版本缺少可用譜面');
  chart=c;notes=[...c.notes].sort((a,b)=>a.time-b.time||a.midi-b.midi);queue=arrangement(c);backingCount=queue.length-notes.length;mode='demo';eventCount=0;byPart={player:0,backing:0};lastEvent=null;
- kb=c.keyboard??data.keyboard;paused=0;buildBars();layout();keysUI();buttons();showArrangement();
- $('edition').textContent=c.sourceLabel+' · '+c.label+($('source').value!=='recording'&&$('level').value==='extreme'?' 全譜':'');
- $('sig').textContent=($('source').value==='elise'?'A 小調':keyNames[c.keyFifths+7]+' 大調')+' · '+c.beatsPerBar+'/'+c.beatType+' · ♩ '+c.bpm+' · '+notes.length.toLocaleString()+' 鍵';
+ kb=c.keyboard??data.keyboard;paused=0;buildBars();layout();buildHorizCue();keysUI();buttons();showArrangement();
+ $('edition').textContent=c.sourceLabel+' · '+c.label+(['reference','elise'].includes($('source').value)&&$('level').value==='extreme'?' 全譜':'');
+ $('sig').textContent=(c.displayKey??($('source').value==='elise'?'A 小調':keyNames[c.keyFifths+7]+' 大調'))+' · '+c.beatsPerBar+'/'+c.beatType+' · ♩ '+Number(c.bpm.toFixed(2))+' · '+notes.length.toLocaleString()+' 鍵';
  $('scrub').max=c.duration;$('total').textContent=clock(c.duration);$('along').disabled=$('demo').disabled=$('restart').disabled=$('scrub').disabled=false;
  if(xmlObjectUrl){URL.revokeObjectURL(xmlObjectUrl);xmlObjectUrl=null;}
  $('xml').href='notation/'+$('source').value+'/'+$('level').value+'.musicxml';$('xml').hidden=false;
- if($('source').value==='elise'){
-  const xml=$('elise-xml-'+$('level').value);
-  if(xml){xmlObjectUrl=URL.createObjectURL(new Blob([JSON.parse(xml.textContent)],{type:'application/vnd.recordare.musicxml+xml'}));$('xml').href=xmlObjectUrl;$('xml').download='fur-elise-'+$('level').value+'.musicxml';}
+ if(['elise','moon'].includes($('source').value)){
+  const xml=$($('source').value+'-xml-'+$('level').value);
+  if(xml){xmlObjectUrl=URL.createObjectURL(new Blob([JSON.parse(xml.textContent)],{type:'application/vnd.recordare.musicxml+xml'}));$('xml').href=xmlObjectUrl;$('xml').download=$('source').value+'-'+$('level').value+'.musicxml';}
  }else $('xml').removeAttribute('download');
  paused=(Math.min(chart.measures,entryBar)-1)*B()*60/chart.bpm;entryBar=1;
  update(paused);status(c.description||c.sourceLabel);
@@ -522,7 +672,7 @@ async function load(){
  const rev=++revision;pause();stopManual();chart=null;data=null;dirty=true;CanonDenseRows.clear($('scoreFour'));$('scoreOverview').replaceChildren();$score.replaceChildren();$('keys').replaceChildren();
  for(const id of ['along','demo','restart','scrub','next','prev'])$(id).disabled=true;backingCount=0;showArrangement();
  $('edition').textContent='載入中…';$('pageCount').textContent='—';$('xml').hidden=true;fetcher?.abort();fetcher=new AbortController();
- try{const src=songInfo().file,inline=$('source').value==='elise'?$('elise-pack'):null;
+ try{const src=songInfo().file,inline=$($('source').value+'-pack');
   let parsed;if(inline)parsed=JSON.parse(inline.textContent);
   else {const r=await fetch(src,{signal:fetcher.signal,cache:'no-cache'});if(!r.ok)throw Error(src+' · HTTP '+r.status);parsed=await r.json();}
   if(rev!==revision)return;data=parsed;apply();
@@ -535,8 +685,8 @@ function editionChoices(){
  $('densityReport').hidden=false;$('densityReport').href='review.html?report=kps&song='+info.report;
  $('densityReport').setAttribute('aria-label',info.title+' KPS 四級曲線報告，另開分頁');
  $('workTitle').textContent=info.title;$('songSubtitle').textContent=info.subtitle;
- $('composer').textContent=$('source').value==='elise'?'Ludwig van Beethoven':'Johann Pachelbel';
- $('composerFolio').textContent='PIANO / '+($('source').value==='elise'?'BEETHOVEN':'PACHELBEL');
+ $('composer').textContent=$('source').value==='elise'?'Ludwig van Beethoven':$('source').value==='moon'?'Bart Howard':'Johann Pachelbel';
+ $('composerFolio').textContent='PIANO / '+($('source').value==='elise'?'BEETHOVEN':$('source').value==='moon'?'FLY ME TO THE MOON':'PACHELBEL');
  document.title=info.title+' · 五線譜練習室';
  options[0].textContent=ref?'Easy · Verse 主題':'Easy';
  options[3].textContent=ref?'Extreme · D 調全譜':$('source').value==='elise'?'Extreme · 全譜':'Extreme · 候選編配';

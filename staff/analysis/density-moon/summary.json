@@ -1,0 +1,792 @@
+{
+  "analysis_version": 4,
+  "song_id": "moon",
+  "title": "Fly Me To The Moon",
+  "edition": "Fly Me To The Moon · 真實鋼琴校對版 (7697)",
+  "notice": "以真實鋼琴獨奏 MIDI（github_hunterae.mid）作基準，自動移調及小節對齊至 7697 時間軸（衝突以真琴譜為準），再由 Extreme 自上而下生成 Easy（0 和弦全單鍵）⊂ Normal ⊂ Hard ⊂ Extreme；已清除 5.16s 前及 1:49.7s 後所有 AI 辨音廢音。 Easy 保留本機提供嘅按鍵譜；新增部分係混音辨音候選。Extreme 代表呢份已識別候選集合，唔係已核定嘅原作全譜，亦唔保證原錄音所有聲部都已辨認。",
+  "source_file": "moon.json",
+  "source_sha256": "9dabb9a30999fdd79bc8c635ef92d637a54cc5c2421bda688fcf70ccd2ce83b1",
+  "method": "Each distinct physical attack counts once. Per-bar KPS = keys / actual bar seconds; backing, releases and continued ties do not count. Whole mean includes the declared track tail.",
+  "focus_bars": [
+    19,
+    22
+  ],
+  "editable_bars": [
+    7,
+    45
+  ],
+  "measures": 46,
+  "bpm": 93.00004185001883,
+  "beats_per_bar": 4,
+  "beat_type": 4,
+  "duration": 118.549206,
+  "levels": {
+    "easy": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 8.66,
+        "band": "Lv.1 入門 (Beginner)",
+        "mean": 5.87,
+        "peak8": 9.5,
+        "peak1": 16.0,
+        "keys": 174,
+        "onsets": 174,
+        "chords": 0,
+        "max_chord": 1,
+        "chord_ratio": 0.0,
+        "min_chord_gap_sec": null,
+        "dense_chord_pairs_under_3s": 0,
+        "easy_policy_ideal": true,
+        "easy_policy_pass": true
+      },
+      "whole": {
+        "first_bar": 1,
+        "last_bar": 46,
+        "keys": 174,
+        "distinct_onsets": 174,
+        "seconds": 118.549206,
+        "mean_kps": 1.4677449632180581,
+        "keys_per_min": 88.0646977930835,
+        "min": 0.0,
+        "max": 2.325001046250471,
+        "span": 2.325001046250471,
+        "min_bars": [
+          1,
+          2,
+          44,
+          45,
+          46
+        ],
+        "max_bars": [
+          3,
+          5,
+          7,
+          9,
+          15,
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          35,
+          37,
+          39,
+          41
+        ],
+        "p10": 0.19375008718753922,
+        "p25": 0.38750017437507844,
+        "p50": 1.9375008718753923,
+        "p75": 2.325001046250471,
+        "p90": 2.325001046250471,
+        "p90_minus_p10": 2.131250959062932,
+        "max_chord": 1
+      },
+      "editable": {
+        "first_bar": 7,
+        "last_bar": 45,
+        "keys": 156,
+        "distinct_onsets": 156,
+        "seconds": 100.645116,
+        "mean_kps": 1.5500006975003138,
+        "keys_per_min": 93.00004185001883,
+        "min": 0.0,
+        "max": 2.325001046250471,
+        "span": 2.325001046250471,
+        "min_bars": [
+          44,
+          45
+        ],
+        "max_bars": [
+          7,
+          9,
+          15,
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          35,
+          37,
+          39,
+          41
+        ],
+        "p10": 0.38750017437507844,
+        "p25": 0.5812502615626176,
+        "p50": 1.9375008718753923,
+        "p75": 2.325001046250471,
+        "p90": 2.325001046250471,
+        "p90_minus_p10": 1.9375008718753923,
+        "max_chord": 1
+      },
+      "bars_19_22": {
+        "first_bar": 19,
+        "last_bar": 22,
+        "keys": 18,
+        "distinct_onsets": 18,
+        "seconds": 10.322576,
+        "mean_kps": 1.743750784687853,
+        "keys_per_min": 104.62504708127119,
+        "min": 0.38750017437507844,
+        "max": 2.325001046250471,
+        "span": 1.9375008718753923,
+        "min_bars": [
+          22
+        ],
+        "max_bars": [
+          19,
+          21
+        ],
+        "p10": 0.8525003836251727,
+        "p25": 1.5500006975003138,
+        "p50": 2.131250959062932,
+        "p75": 2.325001046250471,
+        "p90": 2.325001046250471,
+        "p90_minus_p10": 1.4725006626252983,
+        "max_chord": 1
+      },
+      "rolling_peak": {
+        "1": {
+          "window_seconds": 1.0,
+          "keys": 4,
+          "kps": 4.0,
+          "representative_start_seconds": 8.709673500000001,
+          "representative_end_seconds": 9.709673500000001
+        },
+        "2": {
+          "window_seconds": 2.0,
+          "keys": 6,
+          "kps": 3.0,
+          "representative_start_seconds": 8.709673500000001,
+          "representative_end_seconds": 10.709673500000001
+        },
+        "4": {
+          "window_seconds": 4.0,
+          "keys": 10,
+          "kps": 2.5,
+          "representative_start_seconds": 7.096771,
+          "representative_end_seconds": 11.096771
+        }
+      },
+      "backing_keys": 209,
+      "master_attributes_identical": true,
+      "note_sha256": "57fe40447c5328e59629c5472e7532cd7fdf7a717ad08c0dad83b5b5b97b9926",
+      "master_ids_sha256": "2d3e3a79e3cc9cb85033a199c442dc023becbb121d44b015916f7d13981e4771",
+      "bars_13_15": {
+        "first_bar": 13,
+        "last_bar": 15,
+        "keys": 15,
+        "distinct_onsets": 15,
+        "seconds": 7.741932,
+        "mean_kps": 1.9375008718753923,
+        "keys_per_min": 116.25005231252354,
+        "min": 1.5500006975003138,
+        "max": 2.325001046250471,
+        "span": 0.7750003487501571,
+        "min_bars": [
+          13
+        ],
+        "max_bars": [
+          15
+        ],
+        "p10": 1.6275007323753294,
+        "p25": 1.743750784687853,
+        "p50": 1.9375008718753923,
+        "p75": 2.131250959062932,
+        "p90": 2.247501011375455,
+        "p90_minus_p10": 0.6200002790001256,
+        "max_chord": 1
+      },
+      "bars_46_48": {
+        "first_bar": 46,
+        "last_bar": 46,
+        "keys": 0,
+        "distinct_onsets": 0,
+        "seconds": 2.420225999999997,
+        "mean_kps": 0.0,
+        "keys_per_min": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "span": 0.0,
+        "min_bars": [
+          46
+        ],
+        "max_bars": [
+          46
+        ],
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p90_minus_p10": 0.0,
+        "max_chord": 0
+      }
+    },
+    "normal": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 17.03,
+        "band": "Lv.2 簡易 (Easy)",
+        "mean": 9.95,
+        "peak8": 19.0,
+        "peak1": 36.0,
+        "keys": 207,
+        "onsets": 185,
+        "chords": 22,
+        "max_chord": 2,
+        "chord_ratio": 0.1189,
+        "min_chord_gap_sec": 1.29,
+        "dense_chord_pairs_under_3s": 12,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
+      "whole": {
+        "first_bar": 1,
+        "last_bar": 46,
+        "keys": 207,
+        "distinct_onsets": 185,
+        "seconds": 118.549206,
+        "mean_kps": 1.7461103872766555,
+        "keys_per_min": 104.76662323659933,
+        "min": 0.0,
+        "max": 2.712501220625549,
+        "span": 2.712501220625549,
+        "min_bars": [
+          1,
+          2,
+          44,
+          45,
+          46
+        ],
+        "max_bars": [
+          15,
+          19,
+          21,
+          23,
+          27,
+          28,
+          30,
+          32
+        ],
+        "p10": 0.19375008718753922,
+        "p25": 0.7750003487501569,
+        "p50": 2.325001046250471,
+        "p75": 2.325001046250471,
+        "p90": 2.712501220625549,
+        "p90_minus_p10": 2.51875113343801,
+        "max_chord": 2
+      },
+      "editable": {
+        "first_bar": 7,
+        "last_bar": 45,
+        "keys": 187,
+        "distinct_onsets": 166,
+        "seconds": 100.645116,
+        "mean_kps": 1.858013656618966,
+        "keys_per_min": 111.48081939713796,
+        "min": 0.0,
+        "max": 2.712501220625549,
+        "span": 2.712501220625549,
+        "min_bars": [
+          44,
+          45
+        ],
+        "max_bars": [
+          15,
+          19,
+          21,
+          23,
+          27,
+          28,
+          30,
+          32
+        ],
+        "p10": 0.7750003487501569,
+        "p25": 1.1625005231252354,
+        "p50": 2.325001046250471,
+        "p75": 2.325001046250471,
+        "p90": 2.712501220625549,
+        "p90_minus_p10": 1.937500871875392,
+        "max_chord": 2
+      },
+      "bars_19_22": {
+        "first_bar": 19,
+        "last_bar": 22,
+        "keys": 22,
+        "distinct_onsets": 19,
+        "seconds": 10.322576,
+        "mean_kps": 2.131250959062932,
+        "keys_per_min": 127.8750575437759,
+        "min": 0.7750003487501569,
+        "max": 2.712501220625549,
+        "span": 1.937500871875392,
+        "min_bars": [
+          22
+        ],
+        "max_bars": [
+          19,
+          21
+        ],
+        "p10": 1.240000558000251,
+        "p25": 1.9375008718753923,
+        "p50": 2.51875113343801,
+        "p75": 2.712501220625549,
+        "p90": 2.712501220625549,
+        "p90_minus_p10": 1.4725006626252979,
+        "max_chord": 2
+      },
+      "rolling_peak": {
+        "1": {
+          "window_seconds": 1.0,
+          "keys": 5,
+          "kps": 5.0,
+          "representative_start_seconds": 8.709673500000001,
+          "representative_end_seconds": 9.709673500000001
+        },
+        "2": {
+          "window_seconds": 2.0,
+          "keys": 8,
+          "kps": 4.0,
+          "representative_start_seconds": 29.677406,
+          "representative_end_seconds": 31.677406
+        },
+        "4": {
+          "window_seconds": 4.0,
+          "keys": 12,
+          "kps": 3.0,
+          "representative_start_seconds": 29.677406,
+          "representative_end_seconds": 33.677406000000005
+        }
+      },
+      "backing_keys": 176,
+      "master_attributes_identical": true,
+      "note_sha256": "f85c35b2f624efd25384bf4d04c3e835029c13b835873b8ba9b60979193d1107",
+      "master_ids_sha256": "cac227f378bc8dce2d4bc451e3124f34eb669c3f0e6fb84c5176d3cb3b270f80",
+      "bars_13_15": {
+        "first_bar": 13,
+        "last_bar": 15,
+        "keys": 18,
+        "distinct_onsets": 15,
+        "seconds": 7.741932,
+        "mean_kps": 2.325001046250471,
+        "keys_per_min": 139.50006277502825,
+        "min": 1.9375008718753923,
+        "max": 2.712501220625549,
+        "span": 0.7750003487501567,
+        "min_bars": [
+          13
+        ],
+        "max_bars": [
+          15
+        ],
+        "p10": 2.015000906750408,
+        "p25": 2.131250959062932,
+        "p50": 2.325001046250471,
+        "p75": 2.51875113343801,
+        "p90": 2.6350011857505335,
+        "p90_minus_p10": 0.6200002790001253,
+        "max_chord": 2
+      },
+      "bars_46_48": {
+        "first_bar": 46,
+        "last_bar": 46,
+        "keys": 0,
+        "distinct_onsets": 0,
+        "seconds": 2.420225999999997,
+        "mean_kps": 0.0,
+        "keys_per_min": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "span": 0.0,
+        "min_bars": [
+          46
+        ],
+        "max_bars": [
+          46
+        ],
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p90_minus_p10": 0.0,
+        "max_chord": 0
+      }
+    },
+    "hard": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 38.56,
+        "band": "Lv.3 進階 (Normal)",
+        "mean": 21.66,
+        "peak8": 41.5,
+        "peak1": 88.0,
+        "keys": 306,
+        "onsets": 232,
+        "chords": 64,
+        "max_chord": 3,
+        "chord_ratio": 0.2759,
+        "min_chord_gap_sec": 0.645,
+        "dense_chord_pairs_under_3s": 53,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
+      "whole": {
+        "first_bar": 1,
+        "last_bar": 46,
+        "keys": 306,
+        "distinct_onsets": 232,
+        "seconds": 118.549206,
+        "mean_kps": 2.581206659452447,
+        "keys_per_min": 154.87239956714683,
+        "min": 0.0,
+        "max": 3.8750017437507847,
+        "span": 3.8750017437507847,
+        "min_bars": [
+          1,
+          2,
+          44,
+          45,
+          46
+        ],
+        "max_bars": [
+          27,
+          28,
+          30,
+          32
+        ],
+        "p10": 0.5812502615626177,
+        "p25": 1.9375008718753923,
+        "p50": 3.1000013950006275,
+        "p75": 3.487501569375706,
+        "p90": 3.487501569375706,
+        "p90_minus_p10": 2.9062513078130885,
+        "max_chord": 3
+      },
+      "editable": {
+        "first_bar": 7,
+        "last_bar": 45,
+        "keys": 276,
+        "distinct_onsets": 208,
+        "seconds": 100.645116,
+        "mean_kps": 2.742308926346709,
+        "keys_per_min": 164.53853558080255,
+        "min": 0.0,
+        "max": 3.8750017437507847,
+        "span": 3.8750017437507847,
+        "min_bars": [
+          44,
+          45
+        ],
+        "max_bars": [
+          27,
+          28,
+          30,
+          32
+        ],
+        "p10": 1.5500006975003138,
+        "p25": 2.131250959062932,
+        "p50": 3.1000013950006275,
+        "p75": 3.487501569375706,
+        "p90": 3.565001604250723,
+        "p90_minus_p10": 2.015000906750409,
+        "max_chord": 3
+      },
+      "bars_19_22": {
+        "first_bar": 19,
+        "last_bar": 22,
+        "keys": 32,
+        "distinct_onsets": 24,
+        "seconds": 10.322576,
+        "mean_kps": 3.100001395000628,
+        "keys_per_min": 186.00008370003766,
+        "min": 2.325001046250471,
+        "max": 3.487501569375706,
+        "span": 1.1625005231252352,
+        "min_bars": [
+          22
+        ],
+        "max_bars": [
+          19,
+          21
+        ],
+        "p10": 2.557501150875518,
+        "p25": 2.9062513078130885,
+        "p50": 3.293751482188167,
+        "p75": 3.487501569375706,
+        "p90": 3.487501569375706,
+        "p90_minus_p10": 0.930000418500188,
+        "max_chord": 3
+      },
+      "rolling_peak": {
+        "1": {
+          "window_seconds": 1.0,
+          "keys": 7,
+          "kps": 7.0,
+          "representative_start_seconds": 29.677406,
+          "representative_end_seconds": 30.677406
+        },
+        "2": {
+          "window_seconds": 2.0,
+          "keys": 11,
+          "kps": 5.5,
+          "representative_start_seconds": 67.741905,
+          "representative_end_seconds": 69.741905
+        },
+        "4": {
+          "window_seconds": 4.0,
+          "keys": 18,
+          "kps": 4.5,
+          "representative_start_seconds": 66.451583,
+          "representative_end_seconds": 70.451583
+        }
+      },
+      "backing_keys": 77,
+      "master_attributes_identical": true,
+      "note_sha256": "2a29c402583086d2ebaa63e9142927dfda14eaffb91af14271d977b2ae6ce543",
+      "master_ids_sha256": "fb36a1b6cb86e287468abf357979732e0acadc8305209e04a68f9cdfe7cfc427",
+      "bars_13_15": {
+        "first_bar": 13,
+        "last_bar": 15,
+        "keys": 24,
+        "distinct_onsets": 17,
+        "seconds": 7.741932,
+        "mean_kps": 3.1000013950006275,
+        "keys_per_min": 186.00008370003766,
+        "min": 2.325001046250471,
+        "max": 3.487501569375706,
+        "span": 1.1625005231252352,
+        "min_bars": [
+          13
+        ],
+        "max_bars": [
+          14,
+          15
+        ],
+        "p10": 2.557501150875518,
+        "p25": 2.9062513078130885,
+        "p50": 3.487501569375706,
+        "p75": 3.487501569375706,
+        "p90": 3.487501569375706,
+        "p90_minus_p10": 0.930000418500188,
+        "max_chord": 3
+      },
+      "bars_46_48": {
+        "first_bar": 46,
+        "last_bar": 46,
+        "keys": 0,
+        "distinct_onsets": 0,
+        "seconds": 2.420225999999997,
+        "mean_kps": 0.0,
+        "keys_per_min": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "span": 0.0,
+        "min_bars": [
+          46
+        ],
+        "max_bars": [
+          46
+        ],
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p90_minus_p10": 0.0,
+        "max_chord": 0
+      }
+    },
+    "extreme": {
+      "universal_difficulty": {
+        "version": 2,
+        "formula": "E(k) = 4 * k * (2k - 1); score = 0.50*mean + 0.35*peak8 + 0.15*peak1",
+        "score": 74.67,
+        "band": "Lv.4 困難 (Hard)",
+        "mean": 39.65,
+        "peak8": 83.0,
+        "peak1": 172.0,
+        "keys": 383,
+        "onsets": 232,
+        "chords": 108,
+        "max_chord": 4,
+        "chord_ratio": 0.4655,
+        "min_chord_gap_sec": 0.161,
+        "dense_chord_pairs_under_3s": 99,
+        "easy_policy_ideal": false,
+        "easy_policy_pass": false
+      },
+      "whole": {
+        "first_bar": 1,
+        "last_bar": 46,
+        "keys": 383,
+        "distinct_onsets": 232,
+        "seconds": 118.549206,
+        "mean_kps": 3.2307259822558407,
+        "keys_per_min": 193.84355893535044,
+        "min": 0.0,
+        "max": 6.200002790001255,
+        "span": 6.200002790001255,
+        "min_bars": [
+          1,
+          2,
+          44,
+          45,
+          46
+        ],
+        "max_bars": [
+          5,
+          21,
+          27,
+          30,
+          37
+        ],
+        "p10": 0.5812502615626177,
+        "p25": 2.325001046250471,
+        "p50": 3.1000013950006275,
+        "p75": 4.262501918125863,
+        "p90": 6.0062527028137165,
+        "p90_minus_p10": 5.425002441251099,
+        "max_chord": 4
+      },
+      "editable": {
+        "first_bar": 7,
+        "last_bar": 45,
+        "keys": 339,
+        "distinct_onsets": 208,
+        "seconds": 100.645116,
+        "mean_kps": 3.3682707464910666,
+        "keys_per_min": 202.096244789464,
+        "min": 0.0,
+        "max": 6.200002790001255,
+        "span": 6.200002790001255,
+        "min_bars": [
+          44,
+          45
+        ],
+        "max_bars": [
+          21,
+          27,
+          30,
+          37
+        ],
+        "p10": 1.5500006975003138,
+        "p25": 2.325001046250471,
+        "p50": 3.1000013950006275,
+        "p75": 4.262501918125863,
+        "p90": 5.890002650501193,
+        "p90_minus_p10": 4.340001953000879,
+        "max_chord": 4
+      },
+      "bars_19_22": {
+        "first_bar": 19,
+        "last_bar": 22,
+        "keys": 44,
+        "distinct_onsets": 24,
+        "seconds": 10.322576,
+        "mean_kps": 4.262501918125864,
+        "keys_per_min": 255.7501150875518,
+        "min": 2.325001046250471,
+        "max": 6.200002790001255,
+        "span": 3.875001743750784,
+        "min_bars": [
+          22
+        ],
+        "max_bars": [
+          21
+        ],
+        "p10": 2.557501150875518,
+        "p25": 2.9062513078130885,
+        "p50": 4.262501918125863,
+        "p75": 5.6187525284386375,
+        "p90": 5.967502685376208,
+        "p90_minus_p10": 3.4100015345006898,
+        "max_chord": 3
+      },
+      "rolling_peak": {
+        "1": {
+          "window_seconds": 1.0,
+          "keys": 10,
+          "kps": 10.0,
+          "representative_start_seconds": 67.741905,
+          "representative_end_seconds": 68.741905
+        },
+        "2": {
+          "window_seconds": 2.0,
+          "keys": 16,
+          "kps": 8.0,
+          "representative_start_seconds": 66.451583,
+          "representative_end_seconds": 68.451583
+        },
+        "4": {
+          "window_seconds": 4.0,
+          "keys": 26,
+          "kps": 6.5,
+          "representative_start_seconds": 67.096744,
+          "representative_end_seconds": 71.096744
+        }
+      },
+      "backing_keys": 0,
+      "master_attributes_identical": true,
+      "note_sha256": "a59b2dc684c017df266e4e5e1f37d4dedab97417952fb0b87a12dc4369c61cae",
+      "master_ids_sha256": "5739724af50cb6340b5204f94753af58b7a6390611bc766f4ff839ee55ffa170",
+      "bars_13_15": {
+        "first_bar": 13,
+        "last_bar": 15,
+        "keys": 26,
+        "distinct_onsets": 17,
+        "seconds": 7.741932,
+        "mean_kps": 3.358334844584013,
+        "keys_per_min": 201.5000906750408,
+        "min": 2.325001046250471,
+        "max": 4.262501918125863,
+        "span": 1.9375008718753919,
+        "min_bars": [
+          13
+        ],
+        "max_bars": [
+          15
+        ],
+        "p10": 2.557501150875518,
+        "p25": 2.9062513078130885,
+        "p50": 3.487501569375706,
+        "p75": 3.8750017437507847,
+        "p90": 4.107501848375831,
+        "p90_minus_p10": 1.5500006975003129,
+        "max_chord": 3
+      },
+      "bars_46_48": {
+        "first_bar": 46,
+        "last_bar": 46,
+        "keys": 0,
+        "distinct_onsets": 0,
+        "seconds": 2.420225999999997,
+        "mean_kps": 0.0,
+        "keys_per_min": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "span": 0.0,
+        "min_bars": [
+          46
+        ],
+        "max_bars": [
+          46
+        ],
+        "p10": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "p90_minus_p10": 0.0,
+        "max_chord": 0
+      }
+    }
+  }
+}

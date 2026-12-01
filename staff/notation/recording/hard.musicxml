@@ -7785,47 +7785,11 @@
       <backup>
         <duration>32</duration>
       </backup>
-      <note color="#246B81">
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>2</duration>
-        <voice>5</voice>
-        <type>16th</type>
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>r</text>
-        </lyric>
-      </note>
       <note print-object="no">
-        <rest />
-        <duration>12</duration>
+        <rest measure="yes" />
+        <duration>32</duration>
         <voice>5</voice>
-        <type>quarter</type>
-        <dot />
-        <staff>2</staff>
-      </note>
-      <note color="#246B81">
-        <pitch>
-          <step>F</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>12</duration>
-        <voice>5</voice>
-        <type>quarter</type>
-        <dot />
-        <staff>2</staff>
-        <lyric number="1" name="PC key">
-          <text>r</text>
-        </lyric>
-      </note>
-      <note print-object="no">
-        <rest />
-        <duration>6</duration>
-        <voice>5</voice>
-        <type>eighth</type>
-        <dot />
+        <type>whole</type>
         <staff>2</staff>
       </note>
       <backup>

@@ -1,10 +1,10 @@
 {
   "canonMutopia": {
-    "sha256": "c647d813e8be57d92cf18544eeac3b3baa9ab76ffb8f7817f18084f3982263b8",
+    "sha256": "bd781581602a85d05202c3b66b31239a20488ad39f5e68f7d3efce3a3307513d",
     "grades": {
       "easy": {
-        "keys": 471,
-        "backing": 1459,
+        "keys": 371,
+        "backing": 1559,
         "duration": 248.72727272727272
       },
       "normal": {
@@ -25,52 +25,77 @@
     }
   },
   "canonFull": {
-    "sha256": "4f23a5e0a7dab2af12d323788d12f096f50da62c091284d6e48ee94d4e3d5295",
+    "sha256": "8ee5bc99460b47ea77314081eedaf4e8f59fffaa573801821a9acac604762c8f",
     "grades": {
       "easy": {
-        "keys": 192,
-        "backing": 248,
+        "keys": 184,
+        "backing": 252,
         "duration": 163.264
       },
       "normal": {
         "keys": 258,
-        "backing": 182,
+        "backing": 178,
         "duration": 163.264
       },
       "hard": {
-        "keys": 395,
-        "backing": 45,
+        "keys": 393,
+        "backing": 43,
         "duration": 163.264
       },
       "extreme": {
-        "keys": 440,
+        "keys": 436,
         "backing": 0,
         "duration": 163.264
       }
     }
   },
   "furElise": {
-    "sha256": "fce7a94c77c22a59484c348b5aaf1c4f3e013805ea99808c9d6cc77edb9ea423",
+    "sha256": "fac30c99aec55d2a2e293a457eaad9a22981bbab293ded04e9fca97bad963932",
     "grades": {
       "easy": {
-        "keys": 387,
-        "backing": 518,
+        "keys": 462,
+        "backing": 443,
         "duration": 131.25
       },
       "normal": {
-        "keys": 634,
-        "backing": 271,
+        "keys": 609,
+        "backing": 296,
         "duration": 131.25
       },
       "hard": {
-        "keys": 787,
-        "backing": 118,
+        "keys": 762,
+        "backing": 143,
         "duration": 131.25
       },
       "extreme": {
         "keys": 905,
         "backing": 0,
         "duration": 131.25
+      }
+    }
+  },
+  "flyMoon": {
+    "sha256": "9dabb9a30999fdd79bc8c635ef92d637a54cc5c2421bda688fcf70ccd2ce83b1",
+    "grades": {
+      "easy": {
+        "keys": 174,
+        "backing": 209,
+        "duration": 118.549206
+      },
+      "normal": {
+        "keys": 207,
+        "backing": 176,
+        "duration": 118.549206
+      },
+      "hard": {
+        "keys": 306,
+        "backing": 77,
+        "duration": 118.549206
+      },
+      "extreme": {
+        "keys": 383,
+        "backing": 0,
+        "duration": 118.549206
       }
     }
   }
