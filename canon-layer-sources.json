@@ -50,7 +50,7 @@
     }
   },
   "furElise": {
-    "sha256": "fac30c99aec55d2a2e293a457eaad9a22981bbab293ded04e9fca97bad963932",
+    "sha256": "384fa266837c5210de392b86b20ce8792479068eae4ae4356861f72a867862ca",
     "grades": {
       "easy": {
         "keys": 462,
@@ -75,7 +75,7 @@
     }
   },
   "flyMoon": {
-    "sha256": "9dabb9a30999fdd79bc8c635ef92d637a54cc5c2421bda688fcf70ccd2ce83b1",
+    "sha256": "a22aa53860de0b92c5727f75dbd3827bdf481b5b292d7154d16434434e83fad0",
     "grades": {
       "easy": {
         "keys": 174,

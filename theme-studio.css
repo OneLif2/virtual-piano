@@ -663,7 +663,7 @@ html[data-score-view=auto] .read-pitch {
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
 }
 
-/* Crisp dark backdrop halo on attack glyph so passing sustain bars never obscure letters */
+/* Clean transparent attack glyph — no black backdrop box behind letters */
 html[data-score-view=horizontal] .read-pitch .notation-text,
 html[data-score-view=auto] .read-pitch .notation-text {
   position: relative;
@@ -671,10 +671,10 @@ html[data-score-view=auto] .read-pitch .notation-text {
   display: inline-flex;
   align-items: center;
   height: auto;
-  padding: 1px 5px;
-  border-radius: 5px;
-  background: rgba(12, 17, 25, 0.84);
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   overflow: visible;
 }
 
@@ -700,14 +700,14 @@ html[data-score-view=auto] .read-note[data-state=done] .read-pitch[data-grade=de
   color: #536478 !important;
 }
 
-/* Unified Non-Overlapping Sustain Tail Ribbon with exact note-off endBeat alignment */
+/* Unified Non-Overlapping Sustain Tail Ribbon starting cleanly after transparent letter */
 .cue-tail {
   position: absolute;
-  left: var(--letter-attack, 0px);
+  left: calc(100% + 5px);
   top: 50%;
-  height: 5px;
+  height: 3.5px;
   transform: translateY(-50%);
-  border-radius: 0 999px 999px 0;
+  border-radius: 999px;
   pointer-events: none;
   z-index: 1;
   background:
@@ -719,7 +719,7 @@ html[data-score-view=auto] .read-note[data-state=done] .read-pitch[data-grade=de
       rgba(9, 13, 20, 0.72) var(--quarter-px, 28px)
     ),
     linear-gradient(90deg, currentColor 0%, color-mix(in srgb, currentColor 48%, transparent) 100%);
-  opacity: 0.48;
+  opacity: 0.55;
   box-shadow: 0 0 8px color-mix(in srgb, currentColor 22%, transparent);
 }
 

@@ -372,7 +372,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -581,7 +581,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -1019,7 +1019,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -1252,7 +1252,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -2010,7 +2010,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -3737,7 +3737,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -3946,7 +3946,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -4384,7 +4384,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -4617,7 +4617,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -5820,7 +5820,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -6019,7 +6019,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -7433,7 +7433,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -7642,7 +7642,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>
@@ -8080,7 +8080,7 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <lyric number="1" name="PC key">
-          <text>NP0</text>
+          <text>`</text>
         </lyric>
       </note>
       <note>
@@ -8313,7 +8313,7 @@
         <type>quarter</type>
         <staff>2</staff>
         <lyric number="1" name="PC key">
-          <text>NP1</text>
+          <text>4</text>
         </lyric>
       </note>
       <note>

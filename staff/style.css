@@ -251,8 +251,8 @@
 .sh-note.bass{color:#b7cff6}
 .sh-note .sh-key{
   position:relative;z-index:2;
-  padding:1px 4px;border-radius:4px;
-  background:rgba(15,30,34,.82);
+  padding:0;border-radius:0;
+  background:transparent;
 }
 .sh-note .sh-tail{
   position:absolute;left:0;top:50%;height:2px;margin-top:-1px;

@@ -5,7 +5,7 @@
   "edition": "Für Elise · Mutopia 931 · A 小調",
   "notice": "Mutopia 931 完整 MIDI 演奏形態全部實體起音，無自動伴奏；並非只得開頭主題。 原始 MIDI 嘅 0.5 拍弱起前補 1 拍休止以成完整 3/8 小節；唔轉調，三連音及裝飾音時間保留。播放及重建唔需要互聯網。 照來源 MIDI 次序完整播放一次，唔額外重播反覆；取樣報告唔代表重新核定原始紙譜。",
   "source_file": "elise.json",
-  "source_sha256": "fac30c99aec55d2a2e293a457eaad9a22981bbab293ded04e9fca97bad963932",
+  "source_sha256": "384fa266837c5210de392b86b20ce8792479068eae4ae4356861f72a867862ca",
   "method": "Each distinct physical attack counts once. Per-bar KPS = keys / actual bar seconds; backing, releases and continued ties do not count. Whole mean includes the declared track tail.",
   "focus_bars": [
     19,
@@ -174,7 +174,7 @@
       },
       "backing_keys": 443,
       "master_attributes_identical": true,
-      "note_sha256": "12db570d5674f0b90f1af6feace1a2f44ecbc277bb025156979ff501656f5363",
+      "note_sha256": "1e2c92425d4982a734db2338128e605207cb8172415e11e347c0394242f7b0b8",
       "master_ids_sha256": "777e0a2b399a3e09549764c2af52c23486e3c3d4ce965ab4dfad82b367f6bd39",
       "bars_13_15": {
         "first_bar": 13,
@@ -370,7 +370,7 @@
       },
       "backing_keys": 296,
       "master_attributes_identical": true,
-      "note_sha256": "b570681edacd7f64edf863aeba7b8cbfca42c2b2c18097c470333cfa07fcf0c0",
+      "note_sha256": "b8d2edb7e525a14b75346ad2a90bfd3dbb18fe7bc736640da361723f0fd685d6",
       "master_ids_sha256": "d3c9d3493535eb38159abe0cae589baefbdcf0db62685a1157e16ba725647881",
       "bars_13_15": {
         "first_bar": 13,
@@ -564,7 +564,7 @@
       },
       "backing_keys": 143,
       "master_attributes_identical": true,
-      "note_sha256": "4ed9c42a30b85c39eb85f8fec89050fdc1e0f608f0e11a2edaf8f1d66113780f",
+      "note_sha256": "0b18b71db379206ca605a4b92cdf5018cc0940a7e41ce33d45cffa681029a331",
       "master_ids_sha256": "7cf91af22a75cc89c4973ed1e6467676fc214f16d73c3e39cf65dbb226e5f75c",
       "bars_13_15": {
         "first_bar": 13,
@@ -747,7 +747,7 @@
       },
       "backing_keys": 0,
       "master_attributes_identical": true,
-      "note_sha256": "f57143b24acc449a33ae7ad33aac10af8847e6dca32977de0550f5f4b516a230",
+      "note_sha256": "67226c84b2128701d36c9afea0f27f639d523018a9770392819681f2255c1610",
       "master_ids_sha256": "a051c6b3988ebde40935ac07179ada3ed57db32a6a47f498548832d5be2406d7",
       "bars_13_15": {
         "first_bar": 13,

@@ -5,7 +5,7 @@
   "edition": "Fly Me To The Moon · 真實鋼琴校對版 (7697)",
   "notice": "以真實鋼琴獨奏 MIDI（github_hunterae.mid）作基準，自動移調及小節對齊至 7697 時間軸（衝突以真琴譜為準），再由 Extreme 自上而下生成 Easy（0 和弦全單鍵）⊂ Normal ⊂ Hard ⊂ Extreme；已清除 5.16s 前及 1:49.7s 後所有 AI 辨音廢音。 Easy 保留本機提供嘅按鍵譜；新增部分係混音辨音候選。Extreme 代表呢份已識別候選集合，唔係已核定嘅原作全譜，亦唔保證原錄音所有聲部都已辨認。",
   "source_file": "moon.json",
-  "source_sha256": "9dabb9a30999fdd79bc8c635ef92d637a54cc5c2421bda688fcf70ccd2ce83b1",
+  "source_sha256": "a22aa53860de0b92c5727f75dbd3827bdf481b5b292d7154d16434434e83fad0",
   "method": "Each distinct physical attack counts once. Per-bar KPS = keys / actual bar seconds; backing, releases and continued ties do not count. Whole mean includes the declared track tail.",
   "focus_bars": [
     19,
@@ -174,7 +174,7 @@
       },
       "backing_keys": 209,
       "master_attributes_identical": true,
-      "note_sha256": "57fe40447c5328e59629c5472e7532cd7fdf7a717ad08c0dad83b5b5b97b9926",
+      "note_sha256": "db7cd6d1580e510f1ba11b130acdee323cc691820ae7202fbcd8373103181047",
       "master_ids_sha256": "2d3e3a79e3cc9cb85033a199c442dc023becbb121d44b015916f7d13981e4771",
       "bars_13_15": {
         "first_bar": 13,
@@ -366,7 +366,7 @@
       },
       "backing_keys": 176,
       "master_attributes_identical": true,
-      "note_sha256": "f85c35b2f624efd25384bf4d04c3e835029c13b835873b8ba9b60979193d1107",
+      "note_sha256": "e76abf9d3909dd860e91560d6dc5b56e120c902ee1d782eb3a2a84a2b0a00711",
       "master_ids_sha256": "cac227f378bc8dce2d4bc451e3124f34eb669c3f0e6fb84c5176d3cb3b270f80",
       "bars_13_15": {
         "first_bar": 13,
@@ -550,7 +550,7 @@
       },
       "backing_keys": 77,
       "master_attributes_identical": true,
-      "note_sha256": "2a29c402583086d2ebaa63e9142927dfda14eaffb91af14271d977b2ae6ce543",
+      "note_sha256": "4d1beb1af711adaf7c3a5033f9a035c534d02f1220bf8ac2fec621fece6e0a98",
       "master_ids_sha256": "fb36a1b6cb86e287468abf357979732e0acadc8305209e04a68f9cdfe7cfc427",
       "bars_13_15": {
         "first_bar": 13,
@@ -735,7 +735,7 @@
       },
       "backing_keys": 0,
       "master_attributes_identical": true,
-      "note_sha256": "a59b2dc684c017df266e4e5e1f37d4dedab97417952fb0b87a12dc4369c61cae",
+      "note_sha256": "1285768959618c878bbc18c6d81e67d8df46ff97bc9dd4eeeaf5222b257ba5fe",
       "master_ids_sha256": "5739724af50cb6340b5204f94753af58b7a6390611bc766f4ff839ee55ffa170",
       "bars_13_15": {
         "first_bar": 13,
