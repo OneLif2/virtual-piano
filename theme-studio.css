@@ -1957,3 +1957,32 @@ html[data-keymap-open="true"] #keybed .key:hover {
   outline: 2px dashed rgba(245, 194, 107, 0.78);
   outline-offset: -2px;
 }
+
+/* Synchronized dual highlight on BOTH 84-key board layout and piano keyboard */
+.km-key.km-live-active {
+  border-color: #66e6c2 !important;
+  background: linear-gradient(180deg, #215b4f 0%, #154038 100%) !important;
+  color: #eafff8 !important;
+  box-shadow: 0 0 0 2px rgba(102, 230, 194, 0.55), 0 0 14px rgba(102, 230, 194, 0.5) !important;
+  transform: translateY(-1px);
+}
+
+.km-key.km-live-active .km-note {
+  color: #fff3c4 !important;
+}
+
+#keybed .key.white.km-live-active {
+  background: linear-gradient(180deg, #62e3be 0%, #c6fff0 48%, #85eccf 100%) !important;
+  outline: 3px solid #66e6c2 !important;
+  outline-offset: -3px !important;
+  box-shadow: 0 0 18px rgba(102, 230, 194, 0.8), inset 0 -4px 0 #31a886 !important;
+  z-index: 8 !important;
+}
+
+#keybed .key.black.km-live-active {
+  background: linear-gradient(115deg, #1b6b59 0%, #3ab899 70%, #1d705d 100%) !important;
+  outline: 2.5px solid #96ffe1 !important;
+  outline-offset: -2px !important;
+  box-shadow: 0 0 16px rgba(102, 230, 194, 0.85) !important;
+  z-index: 9 !important;
+}

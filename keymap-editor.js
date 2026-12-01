@@ -152,10 +152,72 @@
   let selectedKey = null; // { code, label }
   let draggingKey = null;
   let dirty = false;
+  let savedLiveMode = false; // True right after Save: clicking keys highlights both board & piano cleanly
+  let highlightedCode = null;
+  let highlightedMidi = null;
   let uiRefs = null;
+  const pressedCodes = new Set();
 
   function host() {
     return window.NocturneKeymapHost || null;
+  }
+
+  function applyLiveHighlights() {
+    const entries = host()?.getEntries() || [];
+    const byCode = new Map(entries.map((e) => [e.code, e.pitch]));
+    const byMidi = new Map(entries.map((e) => [e.pitch, e.code]));
+    const activeCodes = new Set(pressedCodes);
+    const activeMidis = new Set();
+
+    if (highlightedCode) activeCodes.add(highlightedCode);
+    if (selectedKey?.code) activeCodes.add(selectedKey.code);
+    for (const c of activeCodes) {
+      if (byCode.has(c)) activeMidis.add(byCode.get(c));
+    }
+    if (Number.isInteger(highlightedMidi)) {
+      activeMidis.add(highlightedMidi);
+      if (byMidi.has(highlightedMidi)) activeCodes.add(byMidi.get(highlightedMidi));
+    }
+
+    if (uiRefs?.grid) {
+      uiRefs.grid.querySelectorAll('.km-key').forEach((el) => {
+        const on = activeCodes.has(el.dataset.code);
+        el.classList.toggle('km-live-active', on);
+      });
+    }
+    const keybed = document.getElementById('keybed');
+    if (keybed) {
+      keybed.querySelectorAll('.key[data-midi]').forEach((el) => {
+        const on = activeMidis.has(Number(el.dataset.midi));
+        el.classList.toggle('km-live-active', on);
+      });
+    }
+  }
+
+  function clearLiveHighlights() {
+    highlightedCode = null;
+    highlightedMidi = null;
+    pressedCodes.clear();
+    applyLiveHighlights();
+  }
+
+  function highlightPairByCode(code, scrollPiano = true) {
+    highlightedCode = code || null;
+    highlightedMidi = null;
+    applyLiveHighlights();
+    if (scrollPiano && code && host()) {
+      const match = host().getEntries().find((e) => e.code === code);
+      if (match) {
+        const keyEl = document.querySelector(`#keybed .key[data-midi="${match.pitch}"]`);
+        keyEl?.scrollIntoView?.({ behavior: 'smooth', block: 'nearest', inline: 'nearest' });
+      }
+    }
+  }
+
+  function highlightPairByMidi(midi) {
+    highlightedMidi = Number.isInteger(midi) ? midi : null;
+    highlightedCode = null;
+    applyLiveHighlights();
   }
 
   function currentScope() {
@@ -219,12 +281,33 @@
         });
 
         btn.addEventListener('click', () => {
+          const boundEntry = host()?.getEntries().find((e) => e.code === spec.code) || null;
+          if (savedLiveMode && !dirty) {
+            // After Save: clicking any keyboard button highlights BOTH the board key and its piano key!
+            selectedKey = null;
+            highlightPairByCode(spec.code, true);
+            if (boundEntry) {
+              setStatus(`已高亮對應：「${spec.display || spec.label}」 ↔ 鋼琴鍵 ${midiName(boundEntry.pitch)}（拖曳此鍵到其他琴鍵仍可隨時修改）`, 'ok');
+            } else {
+              selectedKey = { code: spec.code, label: spec.label };
+              setStatus(`「${spec.display || spec.label}」尚未綁定：可直接拖曳到下方鋼琴鍵或點目標鋼琴鍵綁定。`, 'info');
+              renderKeyboardGrid();
+            }
+            return;
+          }
           if (selectedKey?.code === spec.code) {
             selectedKey = null;
+            highlightedCode = null;
+            highlightedMidi = null;
             setStatus('拖曳上方按鍵到下方鋼琴鍵，或先點選一個鍵再點鋼琴鍵。');
           } else {
             selectedKey = { code: spec.code, label: spec.label };
-            setStatus(`已選取「${spec.display || spec.label}」：請點下方鋼琴鍵完成綁定（或拖放）。`);
+            highlightPairByCode(spec.code, true);
+            setStatus(
+              boundEntry
+                ? `已選取「${spec.display || spec.label}」（目前對應 ${midiName(boundEntry.pitch)}）：點下方鋼琴鍵可改綁，或直接拖放。`
+                : `已選取「${spec.display || spec.label}」：請點下方鋼琴鍵完成綁定（或拖放）。`
+            );
           }
           renderKeyboardGrid();
         });
@@ -248,6 +331,7 @@
       const hasSaved = !!(store.global || (songId && store.bySong[songId]));
       uiRefs.count.textContent = `已綁定 ${entries.length} 鍵` + (dirty ? ' · 未儲存' : hasSaved ? ' · 已套用自訂配置' : ' · 預設配置');
     }
+    applyLiveHighlights();
   }
 
   function assignKeyToMidi(code, label, midi) {
@@ -257,7 +341,10 @@
     entries.sort((a, b) => a.pitch - b.pitch);
     host().setEntries(entries);
     dirty = true;
+    savedLiveMode = false;
     selectedKey = null;
+    highlightedCode = code;
+    highlightedMidi = midi;
     host().refreshUI();
     renderKeyboardGrid();
     const spec = KEY_META.get(code);
@@ -271,7 +358,9 @@
     if (next.length === prev.length) return;
     host().setEntries(next);
     dirty = true;
+    savedLiveMode = false;
     if (selectedKey?.code === code) selectedKey = null;
+    if (highlightedCode === code) highlightedCode = null;
     host().refreshUI();
     renderKeyboardGrid();
     const spec = KEY_META.get(code);
@@ -295,9 +384,11 @@
       return;
     }
     dirty = false;
+    savedLiveMode = true;
+    selectedKey = null;
     renderKeyboardGrid();
     const scopeLabel = scope === 'song' ? `目前歌曲 (${songId})` : '所有歌曲（全域）';
-    setStatus(`已儲存自訂鍵位（${entries.length} 鍵 · ${scopeLabel}），重新整理網頁將自動套用！`, 'ok');
+    setStatus(`已儲存自訂鍵位（${entries.length} 鍵 · ${scopeLabel}）！現在點按或按下任一按鍵，鋼琴鍵與鍵盤圖會同步高亮。`, 'ok');
   }
 
   function resetLayout() {
@@ -313,7 +404,9 @@
     }
     writeStore(store);
     dirty = false;
+    savedLiveMode = false;
     selectedKey = null;
+    clearLiveHighlights();
     host().resetToDefaults();
     renderKeyboardGrid();
     setStatus('已還原為預設 84 鍵 MX Mechanical Mini 配置並清除自訂儲存。', 'ok');
@@ -374,6 +467,7 @@
       renderKeyboardGrid();
     } else {
       selectedKey = null;
+      clearLiveHighlights();
       clearKeybedDropHighlight();
     }
   }
@@ -415,15 +509,40 @@
       delete document.documentElement.dataset.keymapDragging;
     });
 
-    // Click-to-assign fallback when a key tile is selected in the mapper tab.
+    // Click-to-assign fallback when a key tile is selected; otherwise highlight both piano & board key!
     keybed.addEventListener('pointerdown', (ev) => {
-      if (activeTab !== 'keymap' || !selectedKey || !uiRefs?.drawer?.open) return;
+      if (activeTab !== 'keymap' || !uiRefs?.drawer?.open) return;
       const keyEl = ev.target.closest('.key[data-midi]');
       if (!keyEl) return;
-      ev.preventDefault();
-      ev.stopImmediatePropagation();
-      assignKeyToMidi(selectedKey.code, selectedKey.label, Number(keyEl.dataset.midi));
+      const midi = Number(keyEl.dataset.midi);
+      if (selectedKey) {
+        ev.preventDefault();
+        ev.stopImmediatePropagation();
+        assignKeyToMidi(selectedKey.code, selectedKey.label, midi);
+        return;
+      }
+      // Highlight both clicked piano key AND its corresponding key on the 84-key board!
+      highlightPairByMidi(midi);
     }, true);
+
+    // Physical keyboard live highlight: pressing any key lights up BOTH the 84-key board and piano key!
+    window.addEventListener('keydown', (ev) => {
+      if (ev.repeat || !uiRefs?.drawer?.open || activeTab !== 'keymap') return;
+      if (!KEY_META.has(ev.code)) return;
+      pressedCodes.add(ev.code);
+      highlightedCode = ev.code;
+      highlightedMidi = null;
+      applyLiveHighlights();
+    }, true);
+
+    window.addEventListener('keyup', (ev) => {
+      if (!pressedCodes.has(ev.code)) return;
+      pressedCodes.delete(ev.code);
+      if (highlightedCode === ev.code && pressedCodes.size === 0) highlightedCode = null;
+      applyLiveHighlights();
+    }, true);
+
+    window.addEventListener('blur', clearLiveHighlights);
   }
 
   function mountUI() {
@@ -545,6 +664,7 @@
       if (drawer.open && activeTab === 'keymap') renderKeyboardGrid();
       if (!drawer.open) {
         selectedKey = null;
+        clearLiveHighlights();
         clearKeybedDropHighlight();
       }
     });
@@ -557,6 +677,7 @@
       const base = host().getEntries();
       const merged = applySaved(base, songId);
       if (merged !== base) {
+        savedLiveMode = true;
         host().setEntries(merged);
         host().refreshUI();
       }
