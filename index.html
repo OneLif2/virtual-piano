@@ -488,7 +488,19 @@ html[data-score-view=horizontal] .read-pitch{overflow:visible}html[data-score-vi
             <label class="field">琴鍵加強（自動＋手動）
               <input id="pianoBoost" aria-label="琴鍵加強（自動及手動）" aria-valuetext="+5 dB · 178%" type="range" min="0" max="6" step="1" value="5">
               <output id="pianoBoostReadout" for="pianoBoost">+5 dB · 178%</output></label>
-            <label class="field">背景音量 <input id="backingVolume" type="range" min="0" max="100" value="50" aria-label="背景音量"><output id="backingVolumeLabel" for="backingVolume">50%</output></label>
+            <label class="field">背景音量 <input id="backingVolume" type="range" min="0" max="300" value="100" aria-label="背景音量"><output id="backingVolumeLabel" for="backingVolume">100%</output></label>
+            <label class="field">背景音樂加強
+              <input id="backingBoost" aria-label="背景音樂加強" aria-valuetext="+3 dB · 141%" type="range" min="0" max="12" step="1" value="3">
+              <output id="backingBoostReadout" for="backingBoost">+3 dB · 141%</output></label>
+            <div id="customBackingField" class="field">
+              <span>原曲背景錄音（本機載入，不上傳）</span>
+              <div class="actions" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
+                <input id="customBackingInput" type="file" accept="audio/*,.m4a,.mp3,.wav,.ogg" hidden>
+                <button id="customBackingPick" type="button">載入本機原曲（如 song.m4a）</button>
+                <button id="customBackingClear" type="button" hidden>恢復鋼琴伴奏</button>
+              </div>
+              <small id="customBackingInfo" class="hint">公開版因版權不含私密錄音；可選取本機 Fly Me To The Moon 的 song.m4a，僅在瀏覽器記憶體即時同步播放。</small>
+            </div>
             <label id="alongBoostField" class="field" hidden>手彈音量加強
               <input id="alongBoost" aria-label="手彈音量加強" aria-valuetext="+5 dB" type="range" min="0" max="12" step="1" value="5">
               <output id="alongBoostReadout" for="alongBoost">+5 dB</output></label>
@@ -1074,12 +1086,21 @@ function rhythmRetryInput(a,midi,id){
 </script>
 <script>
 /* Shared Web Audio clock: recorded backing is separate from piano key voices. */
-const backingState={buffer:null,loading:null,controller:null,current:null,gain:null,generation:0,lastOffset:0,error:null};
+const backingState={buffer:null,loading:null,controller:null,current:null,gain:null,generation:0,lastOffset:0,error:null,customBySong:new Map()};
+function activeCustomBacking(){
+  return backingState.customBySong.get(guide?.song?.value)||null;
+}
+function backingEffectiveGain(){
+  const vol=Number($('backingVolume').value)/100;
+  const db=Number($('backingBoost')?.value??0);
+  return vol*(Number.isFinite(db)?10**(db/20):1);
+}
 function backingSnapshot(){
-  const v=backingState.current;
-  return {loaded:!!backingState.buffer,loading:!!backingState.loading,playing:!!v,
+  const v=backingState.current,custom=activeCustomBacking();
+  return {loaded:!!(custom?.buffer||backingState.buffer),loading:!!backingState.loading,playing:!!v,
+    customRecording:custom?.name||null,effectiveGain:backingEffectiveGain(),
     offset:v?v.offset+Math.max(0,ctx.currentTime-v.when):backingState.lastOffset,
-    duration:backingState.buffer?.duration||0,ownerMode:v?.owner.mode||null,error:backingState.error};
+    duration:(custom?.buffer||backingState.buffer)?.duration||0,ownerMode:v?.owner.mode||null,error:backingState.error};
 }
 window.NocturneBacking=Object.freeze({snapshot:backingSnapshot});
 function backingStatus(text){
@@ -1087,13 +1108,30 @@ function backingStatus(text){
   el.dataset.playing=String(!!backingState.current);
 }
 function symbolicBackingBus(){
- if(!backingState.gain){backingState.gain=ctx.createGain();backingState.gain.gain.value=Number($('backingVolume').value)/100;backingState.gain.connect(master);}
+ if(!backingState.gain){backingState.gain=ctx.createGain();backingState.gain.gain.value=backingEffectiveGain();backingState.gain.connect(master);}
  return backingState.gain;
 }
 function backingVolume(){
-  const v=Number($('backingVolume').value)/100;
-  $('backingVolumeLabel').value=Math.round(v*100)+'%';
-  if(backingState.gain)backingState.gain.gain.setTargetAtTime(v,ctx.currentTime,.02);
+  const vol=Number($('backingVolume').value);
+  const db=Number($('backingBoost')?.value??0);
+  const mult=Number.isFinite(db)?10**(db/20):1;
+  $('backingVolumeLabel').value=Math.round(vol)+'%';
+  if($('backingBoostReadout')){
+    const txt=(db>0?'+':'')+db+' dB · '+Math.round(mult*100)+'%';
+    $('backingBoostReadout').value=txt;
+    $('backingBoost').setAttribute('aria-valuetext',txt);
+  }
+  if(backingState.gain)backingState.gain.gain.setTargetAtTime(backingEffectiveGain(),ctx.currentTime,.02);
+}
+function syncCustomBackingUI(){
+  const custom=activeCustomBacking(),info=$('customBackingInfo'),clear=$('customBackingClear');
+  if(!info||!clear)return;
+  clear.hidden=!custom;
+  if(custom){
+    info.textContent='已本機載入：'+custom.name+'（'+clockText(custom.buffer.duration)+'）· 同步取代純鋼琴伴奏，僅在瀏覽器播放。';
+  }else{
+    info.textContent='公開版因版權不含私密錄音；可選取本機 Fly Me To The Moon 的 song.m4a，僅在瀏覽器記憶體即時同步播放。';
+  }
 }
 function backingCancelRequest(){const wasPending=!!backingState.loading;backingState.generation++;const request=backingState.controller;backingState.controller=null;backingState.loading=null;request?.abort();if(wasPending&&!backingState.current)backingStatus('背景：已取消載入');pianoLoading.cancel('superseded');syncControls();}
 function backingPrepare(length){
@@ -1107,7 +1145,7 @@ function backingPrepare(length){
       if(!r.ok)throw Error('背景音軌 HTTP '+r.status);return r.arrayBuffer();
     }).then(bytes=>ctx.decodeAudioData(bytes)).then(buffer=>{
       backingState.buffer=buffer;
-      if(!backingState.gain){backingState.gain=ctx.createGain();backingState.gain.gain.value=Number($('backingVolume').value)/100;backingState.gain.connect(master);}
+      if(!backingState.gain){backingState.gain=ctx.createGain();backingState.gain.gain.value=backingEffectiveGain();backingState.gain.connect(master);}
       return buffer;
     });
   }
@@ -1131,22 +1169,56 @@ function backingStop(owner){
 }
 function backingStart(a){
   backingStop();
-  if(window.NocturneFullScore?.symbolicBacking){backingStatus(window.NocturneFullScore.tracks[1].notes.length?'伴奏：逐音取樣鋼琴':'全譜：無伴奏');return;}
-  if(!backingState.buffer||lesson!==a||a.retryGate)return;
+  const custom=activeCustomBacking();
+  const buf=custom?.buffer||(!window.NocturneFullScore?.symbolicBacking?backingState.buffer:null);
+  if(!buf){
+    if(window.NocturneFullScore?.symbolicBacking){backingStatus(window.NocturneFullScore.tracks[1].notes.length?'伴奏：逐音取樣鋼琴':'全譜：無伴奏');}
+    return;
+  }
+  if(lesson!==a||a.retryGate)return;
   const when=ctx.currentTime,offset=Math.max(0,(when*1000-a.started)/1000);
-  if(offset>=backingState.buffer.duration){backingStatus('背景：已完結');return;}
+  if(offset>=buf.duration){backingStatus('背景：已完結');return;}
+  const bus=symbolicBackingBus();
   const source=ctx.createBufferSource(),level=ctx.createGain();
-  source.buffer=backingState.buffer;level.gain.value=1;
-  source.connect(level).connect(backingState.gain);
+  source.buffer=buf;level.gain.value=1;
+  source.connect(level).connect(bus);
   const voice={source,level,owner:a,when,offset};
   backingState.current=voice;backingState.lastOffset=offset;
   source.onended=()=>{
     source.disconnect();level.disconnect();
     if(backingState.current===voice){backingState.current=null;backingStatus('背景：已完結');}
   };
-  source.start(when,offset);backingStatus('背景：播放中');
+  source.start(when,offset);backingStatus(custom?'背景：原曲錄音（'+custom.name+'）':'背景：播放中');
 }
 document.getElementById('backingVolume').oninput=backingVolume;
+if(document.getElementById('backingBoost'))document.getElementById('backingBoost').oninput=backingVolume;
+if(document.getElementById('customBackingPick')){
+  document.getElementById('customBackingPick').onclick=()=>document.getElementById('customBackingInput').click();
+  document.getElementById('customBackingInput').onchange=async e=>{
+    const file=e.target.files?.[0];e.target.value='';
+    if(!file||!audio())return;
+    const songKey=guide.song.value;
+    backingStatus('背景：正在解碼 '+file.name+'…');
+    try{
+      const ab=await file.arrayBuffer();
+      const buffer=await ctx.decodeAudioData(ab);
+      backingState.customBySong.set(songKey,{name:file.name,buffer});
+      if(lesson)pauseLesson();
+      syncCustomBackingUI();
+      backingStatus('背景：已載入 '+file.name);
+      feedbackText.textContent='已載入本機原曲錄音「'+file.name+'」，按開始或繼續即可同步播放。';
+    }catch(err){
+      backingStatus('背景：解碼失敗');
+      feedbackText.textContent='未能解碼音檔：'+(err?.message||err);
+    }
+  };
+  document.getElementById('customBackingClear').onclick=()=>{
+    backingState.customBySong.delete(guide.song.value);
+    if(lesson)pauseLesson();
+    syncCustomBackingUI();
+    backingStatus('伴奏：已恢復逐音取樣鋼琴');
+  };
+}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)backingCancelRequest();});
 
 </script>
@@ -2399,7 +2471,7 @@ function guideChange(next=mode){
     $('fullScoreCredit').textContent=selected.sourceLabel+' · '+selected.description+' · 演奏 '+selected.tracks[0].notes.length+' 音，伴奏 '+selected.tracks[1].notes.length+' 音。'+(guide.song.value==='canonFull'?'Short 高難度含模型候選，不代表官方全譜。':guide.song.value==='furElise'?'3/8、♩72；包含來源完整寫定曲式及弱起，不額外新增反覆段。':guide.song.value==='flyMoon'?'以真實鋼琴獨奏 MIDI 對齊校對（衝突以真琴譜為準），純符號伴奏，無私密錄音檔。':'' );
     const link=document.querySelector('.published-staff-link');if(link)link.href='staff/?source='+(guide.song.value==='flyMoon'?'moon':guide.song.value==='furElise'?'elise':guide.song.value==='canonMutopia'?'reference':'recording')+'&level='+selected.grade;
   }
-  selectMode(next);
+  selectMode(next);syncCustomBackingUI();
   const full=isFull();
   $('fullScoreCredit').hidden=$('fullScoreLinks').hidden=!full;ui.demo.disabled=!!full;
   if(full){
@@ -2631,7 +2703,8 @@ ui.preset.addEventListener('change',()=>{
 function normalScoreReleaseFade(){return engine?.presets.find(p=>p.id===ui.preset.value)?.category==='Piano'?undefined:.035;}
 function syncFullAudio(a,beat){
   if(!scoreSounds(a))return totalBeats;
-  const audible=e=>a.mode==='Demo'||(window.NocturneFullScore.symbolicBacking?e.track===1:window.NocturneFullScore.practiceTracks.includes(e.track));
+  const hasCustom=!!activeCustomBacking();
+  const audible=e=>a.mode==='Demo'?(hasCustom?e.track===0:true):(window.NocturneFullScore.symbolicBacking?(!hasCustom&&e.track===1):window.NocturneFullScore.practiceTracks.includes(e.track));
   const slice=fullScore.at(beat);
   const graphBeat=Math.max(a.floor,(ctx.currentTime*1000-a.started)/a.length),horizon=graphBeat+85/a.length;
   // Schedule on the Web Audio timeline, not at JS timer arrival; never replay expired notes after a stall.
