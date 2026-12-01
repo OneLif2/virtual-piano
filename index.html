@@ -453,7 +453,7 @@ html[data-score-view=horizontal] .read-pitch{overflow:visible}html[data-score-vi
 </style>
 <link rel="stylesheet" href="mobile-piano.css?v=e82ac14be5ccdef93fdcd9d8876f40b489f33cf233c796b0a577e80c2ffbe6da" integrity="sha256-6CrBS+XM3vk/3NnYh29AtInzPPIzx5awpXfoDC/75to=" crossorigin="anonymous">
 <style>.published-chart-controls{display:flex;align-items:center;justify-content:center;gap:10px;min-width:0;height:27px}.song-field #song{min-height:26px}.song-field #scoreGrade{min-height:25px;font-size:12px;width:90px;padding:2px 5px;line-height:1.2}.published-grade{display:flex;gap:4px;align-items:center;font-size:12px}.published-grade select{min-height:40px;max-width:110px;background:#21312f;color:#e6f0eb;border:1px solid #49695e;border-radius:7px;padding:5px}.published-staff-link{color:#a1e1ce;font-size:12px;white-space:nowrap}.lesson-head{flex-wrap:wrap}@media(max-width:1000px){.published-chart-controls{height:36px;justify-content:flex-start}.song-field #scoreGrade{min-height:34px}.published-staff-link{padding:6px 1px}.mobile-details-panel .published-chart-controls{height:auto;min-height:44px}.mobile-details-panel .song-field #scoreGrade{min-height:44px;font-size:16px}}</style>
-<link rel="stylesheet" href="theme-studio.css?v=e8c9405f1ff7">
+<link rel="stylesheet" href="theme-studio.css?v=32d5790a28bd">
 </head>
 <body>
 <main class="desk">
@@ -1353,9 +1353,18 @@ for(const [pitch,code,label] of [[38,'KeyA','A'],[42,'KeyG','G'],[85,'BracketLef
 }
 const approvedCanonBindings=layouts.reference.entries.map(e=>({...e}));
 function selectSourceBindings(score){
- const entries=score.keyBindings?score.keyBindings.filter(k=>k.code).map(k=>({pitch:k.midi,code:k.code,label:k.key})):approvedCanonBindings.map(e=>({...e}));
+ const base=score.keyBindings?score.keyBindings.filter(k=>k.code).map(k=>({pitch:k.midi,code:k.code,label:k.key})):approvedCanonBindings.map(e=>({...e}));
+ const entries=window.NocturneKeymap?.applySaved?window.NocturneKeymap.applySaved(base,score?.songId||guide?.song?.value):base;
  layouts.reference.entries=entries;layouts.reference.byCode=new Map(entries.map(e=>[e.code,e]));
+ window.NocturneKeymap?.refresh?.();
 }
+window.NocturneKeymapHost={
+ getEntries:()=>layouts.reference.entries.map(e=>({...e})),
+ setEntries:(list)=>{layouts.reference.entries=list.map(e=>({...e}));layouts.reference.byCode=new Map(layouts.reference.entries.map(e=>[e.code,e]));},
+ getSongId:()=>guide?.song?.value||window.NocturneFullScore?.songId||'custom',
+ refreshUI:()=>{updateOctaveChoices();render();if(typeof drawTimeline==='function')drawTimeline(guidePos);if(typeof drawGuide==='function')drawGuide();},
+ resetToDefaults:()=>{if(window.NocturneFullScore)selectSourceBindings(window.NocturneFullScore);updateOctaveChoices();render();if(typeof drawTimeline==='function')drawTimeline(guidePos);if(typeof drawGuide==='function')drawGuide();}
+};
 const layout=()=>layouts[ui.keyLayout.value],base=()=>48+12*Number(ui.octave.value),shift=()=>Number(ui.transpose.value);
 const mappingOffset=()=>base()-48+shift();
 const bindingFor=midi=>layout().entries.find(e=>e.pitch===midi-mappingOffset());
@@ -3032,6 +3041,7 @@ window.NocturnePublishedLayers={snapshot:()=>({song:guide.song.value,grade:$('sc
 
 </script>
 <script src="sync-mix.js"></script>
+<script src="keymap-editor.js?v=mx84-v1"></script>
 <script>
 /* The native #preset is the only instrument state. This panel is a second view
    of its actual optgroups and options; selecting never starts a voice. */

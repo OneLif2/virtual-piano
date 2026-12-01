@@ -1703,3 +1703,257 @@ html[data-mobile-piano=true] #mobileRevealControls {
   color: var(--nt-jade-bright);
   backdrop-filter: blur(8px);
 }
+
+
+/* ==========================================================================
+   Tools Drawer Tabs + Drag-and-Drop 84-Key MX Mechanical Mini Keymap Editor
+   ========================================================================== */
+.tools-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 4px;
+  margin: 0 0 10px;
+  border-radius: 10px;
+  background: rgba(8, 12, 18, 0.72);
+  border: 1px solid var(--nt-border);
+}
+
+.tools-tab {
+  flex: 1 1 0;
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--nt-muted, #9aa9bc);
+  font: 600 13px/1.2 var(--nt-font-sans, system-ui, sans-serif);
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.tools-tab:hover {
+  color: #edf4fb;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.tools-tab[aria-selected="true"] {
+  color: #dcfff3;
+  background: linear-gradient(180deg, #1f4c43 0%, #163731 100%);
+  border-color: rgba(102, 230, 194, 0.36);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Keep the live piano keybed completely uncovered underneath while mapping keys! */
+.tools-panel[data-tools-tab="keymap"] {
+  position: fixed !important;
+  top: 56px !important;
+  right: max(12px, 2vw) !important;
+  left: auto !important;
+  width: min(820px, 95vw) !important;
+  max-width: 95vw !important;
+  max-height: calc(100vh - var(--key-h, 280px) - 70px) !important;
+  overflow-y: auto !important;
+  z-index: 60 !important;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(102, 230, 194, 0.24) !important;
+}
+
+.km-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.km-pane[hidden] {
+  display: none !important;
+}
+
+.km-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.km-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.km-title-group strong {
+  font-size: 13.5px;
+  color: #f0f5fa;
+}
+
+.km-count {
+  font-size: 11.5px;
+  font-family: var(--nt-font-mono, ui-monospace, monospace);
+  color: #88e6c7;
+}
+
+.km-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.km-scope-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  color: #a9b8ca;
+}
+
+.km-scope-wrap select {
+  min-height: 30px;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  background: var(--nt-well, #0c1119);
+  color: #e6eef7;
+  border: 1px solid var(--nt-border, rgba(255, 255, 255, 0.14));
+}
+
+.km-actions button {
+  min-height: 30px;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a2331;
+  color: #e5eef7;
+  cursor: pointer;
+}
+
+.km-actions button:hover:not(:disabled) {
+  background: #243144;
+  border-color: rgba(102, 230, 194, 0.45);
+}
+
+.km-actions button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.km-actions button.primary {
+  background: linear-gradient(180deg, #7beed0 0%, #4ed6b1 100%);
+  color: #06211a;
+  border-color: transparent;
+  font-weight: 700;
+}
+
+.km-status {
+  margin: 0;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.4;
+  background: rgba(102, 230, 194, 0.08);
+  border: 1px solid rgba(102, 230, 194, 0.2);
+  color: #cde8df;
+}
+
+.km-status[data-tone="warn"] {
+  background: rgba(240, 190, 99, 0.12);
+  border-color: rgba(240, 190, 99, 0.35);
+  color: #ffe3ae;
+}
+
+.km-status[data-tone="ok"] {
+  background: rgba(94, 234, 212, 0.14);
+  border-color: rgba(94, 234, 212, 0.42);
+  color: #d6fff5;
+}
+
+.km-status[data-tone="error"] {
+  background: rgba(248, 113, 113, 0.14);
+  border-color: rgba(248, 113, 113, 0.4);
+  color: #ffd0d0;
+}
+
+.km-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  border-radius: 10px;
+  background: #0a0f17;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.km-row {
+  display: flex;
+  gap: 4px;
+  width: 100%;
+}
+
+.km-key {
+  min-width: 0;
+  height: 40px;
+  padding: 3px 2px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: linear-gradient(180deg, #1b2331 0%, #131924 100%);
+  color: #93a3b8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  cursor: grab;
+  user-select: none;
+  transition: transform 90ms ease, border-color 110ms ease, background 110ms ease, box-shadow 110ms ease;
+}
+
+.km-key:hover {
+  border-color: rgba(102, 230, 194, 0.55);
+  color: #f0f6fc;
+  transform: translateY(-1px);
+}
+
+.km-key[data-bound="true"] {
+  background: linear-gradient(180deg, #193136 0%, #122329 100%);
+  border-color: rgba(102, 230, 194, 0.36);
+  color: #e7f6f1;
+}
+
+.km-key[data-selected="true"],
+.km-key[data-dragging="true"] {
+  border-color: #f5c26b;
+  background: linear-gradient(180deg, #3c3019 0%, #2a2110 100%);
+  color: #fff2cf;
+  box-shadow: 0 0 0 2px rgba(245, 194, 107, 0.45);
+  cursor: grabbing;
+}
+
+.km-cap {
+  font: 700 11.5px/1 var(--nt-font-mono, ui-monospace, monospace);
+  white-space: nowrap;
+}
+
+.km-note {
+  font: 600 9.5px/1 var(--nt-font-mono, ui-monospace, monospace);
+  color: #6fe7c6;
+  white-space: nowrap;
+}
+
+.km-key[data-bound="false"] .km-note {
+  color: rgba(147, 163, 184, 0.42);
+}
+
+/* Piano keybed drop-target highlight while dragging or click-assigning */
+#keybed .key.km-drop-over {
+  outline: 3px solid #66e6c2 !important;
+  outline-offset: -3px !important;
+  box-shadow: 0 0 18px rgba(102, 230, 194, 0.85), inset 0 0 14px rgba(102, 230, 194, 0.55) !important;
+  z-index: 9 !important;
+}
+
+html[data-keymap-open="true"] #keybed .key:hover {
+  outline: 2px dashed rgba(245, 194, 107, 0.78);
+  outline-offset: -2px;
+}
