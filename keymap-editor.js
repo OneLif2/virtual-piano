@@ -1,18 +1,41 @@
-/* Interactive 84-key Logitech MX Mechanical Mini drag-and-drop keymap editor.
+/* Interactive 84-key Logitech MX Mechanical Mini (exact 6-row 75% ANSI) drag-and-drop keymap editor.
    Adds a dedicated "鍵位自訂" tab inside #studioDrawer (.tools-panel),
    supports dragging physical keys onto #keybed piano keys (plus click-to-assign),
+   dual live highlighting (keyboard layout + piano keys), Chrome Keyboard Lock API for F1–F12 (incl. F11),
    and persists saved layouts in localStorage (global or per-song) + JSON export/import. */
 (() => {
   'use strict';
 
   const STORAGE_KEY = 'nocturne.customKeymap.v1';
   const NOTE_NAMES = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
+  const FN_LOCK_CODES = ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'F9', 'F10', 'F11', 'F12'];
   const midiName = (m) => NOTE_NAMES[((m % 12) + 12) % 12] + (Math.floor(m / 12) - 1);
 
-  // Physical rows matching Logitech MX Mechanical Mini (84-key 75% ANSI, zero Numpad).
+  // Exact 6-row, 84-key Logitech MX Mechanical Mini (75% ANSI, 16.00u = 64 grid tracks per row).
+  // Key counts per row: 16 + 15 + 15 + 14 + 14 + 10 = 84 physical keys.
   const MX_MINI_ROWS = [
+    // Row 1: 16 × 1u = 16u
     [
-      { code: 'Backquote', label: '`', w: 1 },
+      { code: 'Escape', label: 'Esc', display: 'esc', w: 1, system: true, sub: '離開', tone: 'dark' },
+      { code: 'F1', label: 'F1', w: 1, fnKey: true },
+      { code: 'F2', label: 'F2', w: 1, fnKey: true },
+      { code: 'F3', label: 'F3', w: 1, fnKey: true },
+      { code: 'F4', label: 'F4', w: 1, fnKey: true },
+      { code: 'F5', label: 'F5', w: 1, fnKey: true, tone: 'dark' },
+      { code: 'F6', label: 'F6', w: 1, fnKey: true, tone: 'dark' },
+      { code: 'F7', label: 'F7', w: 1, fnKey: true, tone: 'dark' },
+      { code: 'F8', label: 'F8', w: 1, fnKey: true, tone: 'dark' },
+      { code: 'F9', label: 'F9', w: 1, fnKey: true },
+      { code: 'F10', label: 'F10', w: 1, fnKey: true },
+      { code: 'F11', label: 'F11', w: 1, fnKey: true },
+      { code: 'F12', label: 'F12', w: 1, fnKey: true },
+      { code: 'AudioVolumeDown', label: 'Vol-', display: '🔉', w: 1, system: true, sub: '硬體', tone: 'dark' },
+      { code: 'AudioVolumeUp', label: 'Vol+', display: '🔊', w: 1, system: true, sub: '硬體', tone: 'dark' },
+      { code: 'Delete', label: 'Del', display: 'del', w: 1, tone: 'dark' }
+    ],
+    // Row 2: 13 × 1u + 2u + 1u = 16u
+    [
+      { code: 'Backquote', label: '`', w: 1, tone: 'dark' },
       { code: 'Digit1', label: '1', w: 1 },
       { code: 'Digit2', label: '2', w: 1 },
       { code: 'Digit3', label: '3', w: 1 },
@@ -25,11 +48,12 @@
       { code: 'Digit0', label: '0', w: 1 },
       { code: 'Minus', label: '-', w: 1 },
       { code: 'Equal', label: '=', w: 1 },
-      { code: 'Backspace', label: '⌫', w: 1.7 },
-      { code: 'Home', label: 'Home', w: 1.15 }
+      { code: 'Backspace', label: '⌫', display: 'back', w: 2, tone: 'dark' },
+      { code: 'Home', label: 'Home', display: 'home', w: 1, tone: 'dark' }
     ],
+    // Row 3: 1.5u + 12 × 1u + 1.5u + 1u = 16u
     [
-      { code: 'Tab', label: '⇥', w: 1.4 },
+      { code: 'Tab', label: '⇥', display: 'tab', w: 1.5, tone: 'dark' },
       { code: 'KeyQ', label: 'Q', w: 1 },
       { code: 'KeyW', label: 'W', w: 1 },
       { code: 'KeyE', label: 'E', w: 1 },
@@ -42,11 +66,12 @@
       { code: 'KeyP', label: 'P', w: 1 },
       { code: 'BracketLeft', label: '[', w: 1 },
       { code: 'BracketRight', label: ']', w: 1 },
-      { code: 'Backslash', label: '\\', w: 1.3 },
-      { code: 'End', label: 'End', w: 1.15 }
+      { code: 'Backslash', label: '\\', w: 1.5, tone: 'dark' },
+      { code: 'End', label: 'End', display: 'end', w: 1, tone: 'dark' }
     ],
+    // Row 4: 1.75u + 11 × 1u + 2.25u + 1u = 16u
     [
-      { code: 'CapsLock', label: 'CL', w: 1.65 },
+      { code: 'CapsLock', label: 'CL', display: 'caps', w: 1.75, tone: 'dark' },
       { code: 'KeyA', label: 'A', w: 1 },
       { code: 'KeyS', label: 'S', w: 1 },
       { code: 'KeyD', label: 'D', w: 1 },
@@ -58,11 +83,12 @@
       { code: 'KeyL', label: 'L', w: 1 },
       { code: 'Semicolon', label: ';', w: 1 },
       { code: 'Quote', label: "'", w: 1 },
-      { code: 'Enter', label: '↵', w: 1.95 },
-      { code: 'PageUp', label: 'Pg↑', w: 1.15 }
+      { code: 'Enter', label: '↵', display: 'enter', w: 2.25, tone: 'dark' },
+      { code: 'PageUp', label: 'Pg↑', display: 'pg up', w: 1, tone: 'dark' }
     ],
+    // Row 5: 2.25u + 10 × 1u + 1.75u + 1u + 1u = 16u
     [
-      { code: 'ShiftLeft', label: '⇧', display: 'L⇧', w: 2.1 },
+      { code: 'ShiftLeft', label: '⇧', display: 'shift', w: 2.25, tone: 'dark' },
       { code: 'KeyZ', label: 'Z', w: 1 },
       { code: 'KeyX', label: 'X', w: 1 },
       { code: 'KeyC', label: 'C', w: 1 },
@@ -73,21 +99,19 @@
       { code: 'Comma', label: ',', w: 1 },
       { code: 'Period', label: '.', w: 1 },
       { code: 'Slash', label: '/', w: 1 },
-      { code: 'ShiftRight', label: '⇧', display: 'R⇧', w: 1.5 },
+      { code: 'ShiftRight', label: '⇧', display: 'shift', w: 1.75, tone: 'dark' },
       { code: 'ArrowUp', label: '↑', w: 1 },
-      { code: 'PageDown', label: 'Pg↓', w: 1.15 }
+      { code: 'PageDown', label: 'Pg↓', display: 'pg dn', w: 1, tone: 'dark' }
     ],
+    // Row 6: 3 × 1.25u + 6.25u + 6 × 1u = 16u
     [
-      { code: 'F4', label: 'F4', w: 1 },
-      { code: 'F5', label: 'F5', w: 1 },
-      { code: 'F6', label: 'F6', w: 1 },
-      { code: 'F7', label: 'F7', w: 1 },
-      { code: 'F8', label: 'F8', w: 1 },
-      { code: 'F9', label: 'F9', w: 1 },
-      { code: 'F10', label: 'F10', w: 1 },
-      { code: 'F11', label: 'F11', w: 1 },
-      { code: 'F12', label: 'F12', w: 1 },
-      { code: 'Delete', label: 'Del', w: 1.2 },
+      { code: 'ControlLeft', label: 'Ctrl', display: 'ctrl', w: 1.25, system: true, sub: '系統', tone: 'dark' },
+      { code: 'MetaLeft', label: 'Win', display: 'start', w: 1.25, system: true, sub: '系統', tone: 'dark' },
+      { code: 'AltLeft', label: 'Alt', display: 'alt', w: 1.25, system: true, sub: '系統', tone: 'dark' },
+      { code: 'Space', label: 'Space', display: 'space', w: 6.25, system: true, sub: '延音踏板', tone: 'dark' },
+      { code: 'AltRight', label: 'Alt', display: 'alt', w: 1, system: true, sub: '系統', tone: 'dark' },
+      { code: 'Fn', label: 'Fn', display: 'fn', w: 1, system: true, sub: '硬體', tone: 'dark' },
+      { code: 'ControlRight', label: 'Ctrl', display: 'ctrl', w: 1, system: true, sub: '系統', tone: 'dark' },
       { code: 'ArrowLeft', label: '←', w: 1 },
       { code: 'ArrowDown', label: '↓', w: 1 },
       { code: 'ArrowRight', label: '→', w: 1 }
@@ -131,7 +155,9 @@
     for (const item of list) {
       const pitch = Number(item?.pitch);
       const code = String(item?.code || '').trim();
-      const label = String(item?.label || KEY_META.get(code)?.label || code).trim();
+      const meta = KEY_META.get(code);
+      if (meta?.system) continue;
+      const label = String(item?.label || meta?.label || code).trim();
       if (!Number.isInteger(pitch) || pitch < 21 || pitch > 108 || !code || seenCode.has(code) || seenPitch.has(pitch)) continue;
       seenCode.add(code);
       seenPitch.add(pitch);
@@ -155,11 +181,67 @@
   let savedLiveMode = false; // True right after Save: clicking keys highlights both board & piano cleanly
   let highlightedCode = null;
   let highlightedMidi = null;
+  let fnLockActive = false;
   let uiRefs = null;
   const pressedCodes = new Set();
 
   function host() {
     return window.NocturneKeymapHost || null;
+  }
+
+  function updateFnLockUI() {
+    const btn = uiRefs?.lockF11Btn;
+    if (!btn) return;
+    btn.setAttribute('aria-pressed', String(fnLockActive));
+    btn.dataset.locked = String(fnLockActive);
+    btn.textContent = fnLockActive ? '🔓 解除 F11 鎖定' : '🔒 鎖定 F11（全螢幕）';
+    document.documentElement.dataset.fnKeyLocked = String(fnLockActive);
+  }
+
+  async function toggleFnKeyLock() {
+    if (fnLockActive) {
+      try { navigator.keyboard?.unlock?.(); } catch (_) {}
+      fnLockActive = false;
+      if (document.fullscreenElement) {
+        try { await document.exitFullscreen(); } catch (_) {}
+      }
+      updateFnLockUI();
+      setStatus('已解除 F11／功能鍵鎖定並離開全螢幕。', 'info');
+      return false;
+    }
+
+    if (!document.documentElement.requestFullscreen) {
+      setStatus('此瀏覽器不支援全螢幕 API，無法鎖定 F11。', 'error');
+      return false;
+    }
+
+    try {
+      if (!document.fullscreenElement) {
+        await document.documentElement.requestFullscreen();
+      }
+      if (typeof navigator.keyboard?.lock === 'function') {
+        await navigator.keyboard.lock(FN_LOCK_CODES);
+        fnLockActive = true;
+        updateFnLockUI();
+        setStatus(
+          '已啟用 Chrome 全螢幕鍵盤鎖定！F1–F12（含 F11）已停用瀏覽器全螢幕捷徑，可直接當鋼琴鍵（按 Esc 可離開全螢幕；MX Mini 請先按 Fn+Esc 開啟 FnLock）。',
+          'ok'
+        );
+        return true;
+      }
+      fnLockActive = false;
+      updateFnLockUI();
+      setStatus(
+        '已進入全螢幕，但此瀏覽器不支援 Keyboard Lock API（請使用桌面版 Chrome 或 Edge 才能攔截 F11）。',
+        'warn'
+      );
+      return false;
+    } catch (err) {
+      fnLockActive = false;
+      updateFnLockUI();
+      setStatus('無法啟用 F11 鎖定：' + (err?.message || err), 'error');
+      return false;
+    }
   }
 
   function applyLiveHighlights() {
@@ -240,26 +322,57 @@
       const rowEl = document.createElement('div');
       rowEl.className = 'km-row';
       for (const spec of row) {
-        const bound = byCode.get(spec.code);
+        const isSystem = !!spec.system;
+        const bound = !isSystem ? byCode.get(spec.code) : null;
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'km-key';
-        btn.draggable = true;
+        btn.draggable = !isSystem;
         btn.dataset.code = spec.code;
         btn.dataset.bound = String(!!bound);
+        if (isSystem) btn.dataset.system = 'true';
+        if (spec.tone === 'dark') btn.dataset.tone = 'dark';
+        if (spec.fnKey) btn.dataset.fn = 'true';
         if (selectedKey?.code === spec.code) btn.dataset.selected = 'true';
-        btn.style.flex = `${spec.w} 1 0`;
-        btn.title = bound
-          ? `${spec.display || spec.label} → ${midiName(bound.pitch)}（拖到下方鋼琴鍵可改綁；右鍵可解除）`
-          : `${spec.display || spec.label}（未綁定 · 拖到下方鋼琴鍵即可綁定）`;
+        // Exact 64-column sub-unit grid span (1u = 4 tracks, 1.25u = 5, 1.5u = 6, 1.75u = 7, 2u = 8, 2.25u = 9, 6.25u = 25).
+        btn.style.gridColumn = `span ${Math.round(spec.w * 4)}`;
+
+        if (isSystem) {
+          btn.title = `${spec.display || spec.label}（${spec.sub || '系統鍵'} · 固定保留，不可綁定為單音琴鍵）`;
+        } else if (spec.code === 'F11') {
+          btn.title = bound
+            ? `F11 → ${midiName(bound.pitch)}（Chrome 請按上方「🔒 鎖定 F11（全螢幕）」才能停用全螢幕捷徑；MX Mini 請按 Fn+Esc 開啟 FnLock）`
+            : 'F11（可拖曳綁定 · Chrome 需按上方「🔒 鎖定 F11（全螢幕）」才能避免觸發全螢幕；MX Mini 需 Fn+Esc 開啟 FnLock）';
+        } else if (spec.fnKey) {
+          btn.title = bound
+            ? `${spec.label} → ${midiName(bound.pitch)}（拖到下方鋼琴鍵可改綁；MX Mini 請按 Fn+Esc 開啟 FnLock）`
+            : `${spec.label}（未綁定 · 拖到下方鋼琴鍵即可綁定；MX Mini 請按 Fn+Esc 開啟 FnLock）`;
+        } else {
+          btn.title = bound
+            ? `${spec.display || spec.label} → ${midiName(bound.pitch)}（拖到下方鋼琴鍵可改綁；右鍵可解除）`
+            : `${spec.display || spec.label}（未綁定 · 拖到下方鋼琴鍵即可綁定）`;
+        }
 
         const cap = document.createElement('span');
         cap.className = 'km-cap';
         cap.textContent = spec.display || spec.label;
         const note = document.createElement('span');
         note.className = 'km-note';
-        note.textContent = bound ? midiName(bound.pitch) : '—';
+        note.textContent = isSystem ? (spec.sub || '') : (bound ? midiName(bound.pitch) : '—');
         btn.append(cap, note);
+
+        if (isSystem) {
+          btn.addEventListener('click', () => {
+            setStatus(
+              spec.code === 'Space'
+                ? 'Space 空白鍵固定為延音踏板（Sustain），保留給演奏踏板使用。'
+                : `「${spec.display || spec.label}」為系統／硬體功能鍵，保留給鍵盤與系統使用，不綁定為琴鍵。`,
+              'info'
+            );
+          });
+          rowEl.append(btn);
+          continue;
+        }
 
         btn.addEventListener('dragstart', (ev) => {
           draggingKey = { code: spec.code, label: spec.label };
@@ -283,11 +396,14 @@
         btn.addEventListener('click', () => {
           const boundEntry = host()?.getEntries().find((e) => e.code === spec.code) || null;
           if (savedLiveMode && !dirty) {
-            // After Save: clicking any keyboard button highlights BOTH the board key and its piano key!
             selectedKey = null;
             highlightPairByCode(spec.code, true);
             if (boundEntry) {
-              setStatus(`已高亮對應：「${spec.display || spec.label}」 ↔ 鋼琴鍵 ${midiName(boundEntry.pitch)}（拖曳此鍵到其他琴鍵仍可隨時修改）`, 'ok');
+              setStatus(
+                `已高亮對應：「${spec.display || spec.label}」 ↔ 鋼琴鍵 ${midiName(boundEntry.pitch)}` +
+                  (spec.code === 'F11' && !fnLockActive ? '（提示：按上方「🔒 鎖定 F11（全螢幕）」即可在 Chrome 使用 F11 彈奏）' : '（拖曳此鍵到其他琴鍵仍可隨時修改）'),
+                'ok'
+              );
             } else {
               selectedKey = { code: spec.code, label: spec.label };
               setStatus(`「${spec.display || spec.label}」尚未綁定：可直接拖曳到下方鋼琴鍵或點目標鋼琴鍵綁定。`, 'info');
@@ -329,13 +445,13 @@
       const store = readStore();
       const songId = host().getSongId();
       const hasSaved = !!(store.global || (songId && store.bySong[songId]));
-      uiRefs.count.textContent = `已綁定 ${entries.length} 鍵` + (dirty ? ' · 未儲存' : hasSaved ? ' · 已套用自訂配置' : ' · 預設配置');
+      uiRefs.count.textContent = `84 鍵實體比例 · 已綁定 ${entries.length} 鍵` + (dirty ? ' · 未儲存' : hasSaved ? ' · 已套用自訂' : ' · 預設');
     }
     applyLiveHighlights();
   }
 
   function assignKeyToMidi(code, label, midi) {
-    if (!host() || !code || !Number.isInteger(midi)) return;
+    if (!host() || !code || !Number.isInteger(midi) || KEY_META.get(code)?.system) return;
     const entries = host().getEntries().filter((e) => e.code !== code && e.pitch !== midi);
     entries.push({ pitch: midi, code, label: label || KEY_META.get(code)?.label || code });
     entries.sort((a, b) => a.pitch - b.pitch);
@@ -348,7 +464,8 @@
     host().refreshUI();
     renderKeyboardGrid();
     const spec = KEY_META.get(code);
-    setStatus(`已將「${spec?.display || label}」對應至 ${midiName(midi)}（尚未儲存，請按「儲存配置」）`, 'warn');
+    const f11Hint = code === 'F11' && !fnLockActive ? ' · 使用 F11 前請按「🔒 鎖定 F11（全螢幕）」' : '';
+    setStatus(`已將「${spec?.display || label}」對應至 ${midiName(midi)}（尚未儲存，請按「儲存配置」${f11Hint}）`, 'warn');
   }
 
   function unbindCode(code) {
@@ -388,7 +505,12 @@
     selectedKey = null;
     renderKeyboardGrid();
     const scopeLabel = scope === 'song' ? `目前歌曲 (${songId})` : '所有歌曲（全域）';
-    setStatus(`已儲存自訂鍵位（${entries.length} 鍵 · ${scopeLabel}）！現在點按或按下任一按鍵，鋼琴鍵與鍵盤圖會同步高亮。`, 'ok');
+    const hasF11 = entries.some((e) => e.code === 'F11');
+    setStatus(
+      `已儲存自訂鍵位（${entries.length} 鍵 · ${scopeLabel}）！現在點按或按下任一鍵，鋼琴鍵與鍵盤圖會同步高亮。` +
+        (hasF11 && !fnLockActive ? '（偵測到 F11 已綁定：按「🔒 鎖定 F11（全螢幕）」可停用 Chrome 全螢幕）' : ''),
+      'ok'
+    );
   }
 
   function resetLayout() {
@@ -416,7 +538,7 @@
     if (!host()) return;
     const payload = {
       schemaVersion: 1,
-      keyboard: 'Logitech MX Mechanical Mini (84-key)',
+      keyboard: 'Logitech MX Mechanical Mini (84-key 6-row ANSI)',
       songId: host().getSongId(),
       exportedAt: new Date().toISOString(),
       entries: sanitizeEntries(host().getEntries())
@@ -463,7 +585,6 @@
     uiRefs.drawer.dataset.toolsTab = activeTab;
     document.documentElement.dataset.keymapOpen = String(activeTab === 'keymap' && uiRefs.drawer.open);
     if (activeTab === 'keymap') {
-      // Automatically show 88 keys if user wants full drag range? Keep current view, user can switch 34/61/88 freely.
       renderKeyboardGrid();
     } else {
       selectedKey = null;
@@ -521,11 +642,11 @@
         assignKeyToMidi(selectedKey.code, selectedKey.label, midi);
         return;
       }
-      // Highlight both clicked piano key AND its corresponding key on the 84-key board!
       highlightPairByMidi(midi);
     }, true);
 
-    // Physical keyboard live highlight: pressing any key lights up BOTH the 84-key board and piano key!
+    // Physical keyboard live highlight: never call preventDefault in capture phase
+    // so index.html's keydown handler still plays bound notes (including F1–F12).
     window.addEventListener('keydown', (ev) => {
       if (ev.repeat || !uiRefs?.drawer?.open || activeTab !== 'keymap') return;
       if (!KEY_META.has(ev.code)) return;
@@ -542,6 +663,15 @@
       applyLiveHighlights();
     }, true);
 
+    document.addEventListener('fullscreenchange', () => {
+      if (!document.fullscreenElement && fnLockActive) {
+        try { navigator.keyboard?.unlock?.(); } catch (_) {}
+        fnLockActive = false;
+        updateFnLockUI();
+        setStatus('已離開全螢幕，F11／功能鍵鎖定已自動解除。', 'info');
+      }
+    });
+
     window.addEventListener('blur', clearLiveHighlights);
   }
 
@@ -551,7 +681,6 @@
     const head = panel?.querySelector('.tools-head');
     if (!drawer || !panel || !head || panel.querySelector('.tools-tabs')) return;
 
-    // Wrap all existing body children (after .tools-head) into paneGeneral without breaking IDs/listeners.
     const paneGeneral = document.createElement('div');
     paneGeneral.id = 'toolsPaneGeneral';
     paneGeneral.className = 'tools-pane';
@@ -566,7 +695,6 @@
     }
     for (const node of existing) paneGeneral.append(node);
 
-    // Tab bar
     const tabs = document.createElement('div');
     tabs.className = 'tools-tabs';
     tabs.setAttribute('role', 'tablist');
@@ -592,7 +720,6 @@
 
     tabs.append(tabGeneral, tabKeymap);
 
-    // Keymap tab panel
     const paneKeymap = document.createElement('div');
     paneKeymap.id = 'toolsPaneKeymap';
     paneKeymap.className = 'tools-pane km-pane';
@@ -603,26 +730,27 @@
     paneKeymap.innerHTML = `
       <div class="km-toolbar">
         <div class="km-title-group">
-          <strong>Logitech MX Mechanical Mini（84 鍵）拖放對應</strong>
+          <strong>Logitech MX Mechanical Mini（84 鍵）</strong>
           <span id="kmCount" class="km-count"></span>
         </div>
         <div class="km-actions">
           <label class="km-scope-wrap">範圍
             <select id="kmScope" aria-label="儲存套用範圍">
-              <option value="global" selected>所有歌曲（全域）</option>
+              <option value="global" selected>所有歌曲</option>
               <option value="song">僅目前歌曲</option>
             </select>
           </label>
-          <button type="button" id="kmUnbind" disabled>解除所選鍵</button>
-          <button type="button" id="kmReset">↺ 還原預設</button>
+          <button type="button" id="kmLockF11" class="km-lock-btn" aria-pressed="false" title="進入全螢幕並呼叫 Chrome Keyboard Lock API，讓 F11 與 F1–F12 不觸發瀏覽器捷徑">🔒 鎖定 F11（全螢幕）</button>
+          <button type="button" id="kmUnbind" disabled>解除所選</button>
+          <button type="button" id="kmReset">↺ 預設</button>
           <button type="button" id="kmExport" title="匯出 JSON 備份">⬇ 匯出</button>
           <button type="button" id="kmImportBtn" title="從 JSON 匯入">⬆ 匯入</button>
           <input type="file" id="kmImportFile" accept=".json,application/json" hidden>
           <button type="button" id="kmSave" class="primary">💾 儲存配置</button>
         </div>
       </div>
-      <p id="kmStatus" class="km-status" role="status" data-tone="info">拖曳下方任一電腦鍵到頁面底部的鋼琴鍵上（或點選電腦鍵再點鋼琴鍵），完成後按「儲存配置」。右鍵點按鍵可解除綁定。</p>
-      <div id="kmGrid" class="km-grid" aria-label="84 鍵鍵盤配置圖"></div>
+      <p id="kmStatus" class="km-status" role="status" data-tone="info">拖曳下方任一鍵到頁面底部鋼琴鍵（或點按鍵再點琴鍵），完成後按「儲存配置」。使用 F11 請點「🔒 鎖定 F11（全螢幕）」。</p>
+      <div id="kmGrid" class="km-grid" aria-label="Logitech MX Mechanical Mini 84 鍵配置圖"></div>
     `;
 
     panel.append(tabs, paneGeneral, paneKeymap);
@@ -638,6 +766,7 @@
       status: paneKeymap.querySelector('#kmStatus'),
       count: paneKeymap.querySelector('#kmCount'),
       scope: paneKeymap.querySelector('#kmScope'),
+      lockF11Btn: paneKeymap.querySelector('#kmLockF11'),
       unbindBtn: paneKeymap.querySelector('#kmUnbind'),
       resetBtn: paneKeymap.querySelector('#kmReset'),
       exportBtn: paneKeymap.querySelector('#kmExport'),
@@ -648,6 +777,7 @@
 
     tabGeneral.onclick = () => switchTab('general');
     tabKeymap.onclick = () => switchTab('keymap');
+    uiRefs.lockF11Btn.onclick = toggleFnKeyLock;
     uiRefs.saveBtn.onclick = saveLayout;
     uiRefs.resetBtn.onclick = resetLayout;
     uiRefs.unbindBtn.onclick = () => { if (selectedKey) unbindCode(selectedKey.code); };
@@ -670,8 +800,8 @@
     });
 
     bindKeybedDropEvents();
+    updateFnLockUI();
     switchTab('general');
-    // Apply any previously saved custom keymap immediately on page load.
     if (host()) {
       const songId = host().getSongId();
       const base = host().getEntries();
@@ -691,6 +821,8 @@
     assignKeyToMidi,
     saveLayout,
     resetLayout,
+    toggleFnKeyLock,
+    isFnKeyLocked: () => fnLockActive,
     openTab: () => {
       const drawer = document.getElementById('studioDrawer');
       if (drawer) drawer.open = true;

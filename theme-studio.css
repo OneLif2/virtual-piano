@@ -1746,21 +1746,38 @@ html[data-mobile-piano=true] #mobileRevealControls {
 /* Keep the live piano keybed completely uncovered underneath while mapping keys! */
 .tools-panel[data-tools-tab="keymap"] {
   position: fixed !important;
-  top: 56px !important;
+  top: 48px !important;
   right: max(12px, 2vw) !important;
   left: auto !important;
-  width: min(820px, 95vw) !important;
-  max-width: 95vw !important;
-  max-height: calc(100vh - var(--key-h, 280px) - 70px) !important;
+  width: min(920px, 96vw) !important;
+  max-width: 96vw !important;
+  padding: 8px 12px 10px !important;
+  max-height: calc(100vh - var(--key-h, 280px) - 56px) !important;
   overflow-y: auto !important;
   z-index: 60 !important;
   box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(102, 230, 194, 0.24) !important;
 }
 
+.tools-panel[data-tools-tab="keymap"] .tools-head {
+  margin-bottom: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+.tools-panel[data-tools-tab="keymap"] .tools-tabs {
+  margin: 0 0 6px !important;
+  padding: 3px !important;
+}
+
+.tools-panel[data-tools-tab="keymap"] .tools-tab {
+  min-height: 28px !important;
+  padding: 4px 10px !important;
+  font-size: 12.5px !important;
+}
+
 .km-pane {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 5px;
 }
 
 .km-pane[hidden] {
@@ -1772,23 +1789,23 @@ html[data-mobile-piano=true] #mobileRevealControls {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .km-title-group {
   display: flex;
   align-items: baseline;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
 .km-title-group strong {
-  font-size: 13.5px;
+  font-size: 13px;
   color: #f0f5fa;
 }
 
 .km-count {
-  font-size: 11.5px;
+  font-size: 11px;
   font-family: var(--nt-font-mono, ui-monospace, monospace);
   color: #88e6c7;
 }
@@ -1797,21 +1814,21 @@ html[data-mobile-piano=true] #mobileRevealControls {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
 }
 
 .km-scope-wrap {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  font-size: 11.5px;
+  gap: 4px;
+  font-size: 11px;
   color: #a9b8ca;
 }
 
 .km-scope-wrap select {
-  min-height: 30px;
-  padding: 2px 8px;
-  font-size: 12px;
+  min-height: 27px;
+  padding: 2px 6px;
+  font-size: 11.5px;
   border-radius: 6px;
   background: var(--nt-well, #0c1119);
   color: #e6eef7;
@@ -1819,10 +1836,10 @@ html[data-mobile-piano=true] #mobileRevealControls {
 }
 
 .km-actions button {
-  min-height: 30px;
-  padding: 4px 10px;
-  font-size: 12px;
-  border-radius: 7px;
+  min-height: 27px;
+  padding: 3px 8px;
+  font-size: 11.5px;
+  border-radius: 6px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: #1a2331;
   color: #e5eef7;
@@ -1839,6 +1856,24 @@ html[data-mobile-piano=true] #mobileRevealControls {
   cursor: default;
 }
 
+.km-actions button.km-lock-btn {
+  border-color: rgba(245, 194, 107, 0.36);
+  background: linear-gradient(180deg, #272219 0%, #1d1912 100%);
+  color: #ffe4ad;
+}
+
+.km-actions button.km-lock-btn:hover {
+  border-color: rgba(245, 194, 107, 0.72);
+  background: linear-gradient(180deg, #352d1f 0%, #262016 100%);
+}
+
+.km-actions button.km-lock-btn[data-locked="true"] {
+  border-color: #66e6c2;
+  background: linear-gradient(180deg, #1b5246 0%, #123b32 100%);
+  color: #dcfff4;
+  box-shadow: 0 0 12px rgba(102, 230, 194, 0.35);
+}
+
 .km-actions button.primary {
   background: linear-gradient(180deg, #7beed0 0%, #4ed6b1 100%);
   color: #06211a;
@@ -1848,10 +1883,10 @@ html[data-mobile-piano=true] #mobileRevealControls {
 
 .km-status {
   margin: 0;
-  padding: 6px 10px;
-  border-radius: 7px;
-  font-size: 12px;
-  line-height: 1.4;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  line-height: 1.35;
   background: rgba(102, 230, 194, 0.08);
   border: 1px solid rgba(102, 230, 194, 0.2);
   color: #cde8df;
@@ -1878,27 +1913,30 @@ html[data-mobile-piano=true] #mobileRevealControls {
 .km-grid {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  padding: 8px;
+  gap: 3px;
+  padding: 6px;
   border-radius: 10px;
-  background: #0a0f17;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, #10141c 0%, #0a0d14 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
+/* Exact 64-track grid (1u = 4 tracks, 16u per row) so all 6 rows of MX Mechanical Mini align to the subpixel */
 .km-row {
-  display: flex;
-  gap: 4px;
+  display: grid;
+  grid-template-columns: repeat(64, minmax(0, 1fr));
+  gap: 3px;
   width: 100%;
 }
 
 .km-key {
   min-width: 0;
-  height: 40px;
-  padding: 3px 2px;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  background: linear-gradient(180deg, #1b2331 0%, #131924 100%);
-  color: #93a3b8;
+  height: 31px;
+  padding: 2px 1px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(180deg, #273140 0%, #1d2532 100%);
+  color: #a9b8cb;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1906,19 +1944,50 @@ html[data-mobile-piano=true] #mobileRevealControls {
   gap: 1px;
   cursor: grab;
   user-select: none;
+  overflow: hidden;
   transition: transform 90ms ease, border-color 110ms ease, background 110ms ease, box-shadow 110ms ease;
 }
 
-.km-key:hover {
+.km-key[data-tone="dark"] {
+  background: linear-gradient(180deg, #191f2a 0%, #121720 100%);
+  border-color: rgba(255, 255, 255, 0.09);
+  color: #8f9eb3;
+}
+
+.km-key[data-system="true"] {
+  cursor: default;
+  opacity: 0.72;
+  background: linear-gradient(180deg, #141923 0%, #0e121a 100%);
+  border-color: rgba(255, 255, 255, 0.07);
+  color: #77869b;
+}
+
+.km-key[data-system="true"]:hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #96a5ba;
+}
+
+.km-key[data-system="true"] .km-note {
+  font-size: 8px;
+  color: rgba(148, 163, 184, 0.56);
+}
+
+.km-key:hover:not([data-system="true"]) {
   border-color: rgba(102, 230, 194, 0.55);
   color: #f0f6fc;
   transform: translateY(-1px);
 }
 
 .km-key[data-bound="true"] {
-  background: linear-gradient(180deg, #193136 0%, #122329 100%);
-  border-color: rgba(102, 230, 194, 0.36);
+  background: linear-gradient(180deg, #1b363c 0%, #13272d 100%);
+  border-color: rgba(102, 230, 194, 0.38);
   color: #e7f6f1;
+}
+
+.km-key[data-bound="true"][data-tone="dark"] {
+  background: linear-gradient(180deg, #162e34 0%, #0f2127 100%);
+  border-color: rgba(102, 230, 194, 0.34);
 }
 
 .km-key[data-selected="true"],
@@ -1931,18 +2000,18 @@ html[data-mobile-piano=true] #mobileRevealControls {
 }
 
 .km-cap {
-  font: 700 11.5px/1 var(--nt-font-mono, ui-monospace, monospace);
+  font: 700 10.5px/1 var(--nt-font-mono, ui-monospace, monospace);
   white-space: nowrap;
 }
 
 .km-note {
-  font: 600 9.5px/1 var(--nt-font-mono, ui-monospace, monospace);
+  font: 600 8.8px/1 var(--nt-font-mono, ui-monospace, monospace);
   color: #6fe7c6;
   white-space: nowrap;
 }
 
-.km-key[data-bound="false"] .km-note {
-  color: rgba(147, 163, 184, 0.42);
+.km-key[data-bound="false"]:not([data-system="true"]) .km-note {
+  color: rgba(147, 163, 184, 0.38);
 }
 
 /* Piano keybed drop-target highlight while dragging or click-assigning */

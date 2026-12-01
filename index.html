@@ -453,7 +453,7 @@ html[data-score-view=horizontal] .read-pitch{overflow:visible}html[data-score-vi
 </style>
 <link rel="stylesheet" href="mobile-piano.css?v=e82ac14be5ccdef93fdcd9d8876f40b489f33cf233c796b0a577e80c2ffbe6da" integrity="sha256-6CrBS+XM3vk/3NnYh29AtInzPPIzx5awpXfoDC/75to=" crossorigin="anonymous">
 <style>.published-chart-controls{display:flex;align-items:center;justify-content:center;gap:10px;min-width:0;height:27px}.song-field #song{min-height:26px}.song-field #scoreGrade{min-height:25px;font-size:12px;width:90px;padding:2px 5px;line-height:1.2}.published-grade{display:flex;gap:4px;align-items:center;font-size:12px}.published-grade select{min-height:40px;max-width:110px;background:#21312f;color:#e6f0eb;border:1px solid #49695e;border-radius:7px;padding:5px}.published-staff-link{color:#a1e1ce;font-size:12px;white-space:nowrap}.lesson-head{flex-wrap:wrap}@media(max-width:1000px){.published-chart-controls{height:36px;justify-content:flex-start}.song-field #scoreGrade{min-height:34px}.published-staff-link{padding:6px 1px}.mobile-details-panel .published-chart-controls{height:auto;min-height:44px}.mobile-details-panel .song-field #scoreGrade{min-height:44px;font-size:16px}}</style>
-<link rel="stylesheet" href="theme-studio.css?v=6e785c6ac50f">
+<link rel="stylesheet" href="theme-studio.css?v=6c6ab909848a">
 </head>
 <body>
 <main class="desk">
@@ -1780,14 +1780,17 @@ document.addEventListener('keydown',e=>{
   }
   if(k&&(e.code==='Space'||e.code==='Enter')){e.preventDefault();if(!e.repeat)press('f'+e.code,Number(k.dataset.midi));return;}
   if(e.code==='Space'&&!(e.target instanceof Element&&e.target.closest('button,summary,a[href]'))){e.preventDefault();pedalHold=true;updatePedal();return;}
+  const isFnKey=/^F([1-9]|1[0-2])$/.test(e.code);
   const binding=layout().byCode.get(e.code);
   if(binding){
     // Outside full-key focus keep browser defaults (including find-as-you-type shortcuts).
-    if(captured||e.code==='CapsLock')e.preventDefault();
+    if(captured||e.code==='CapsLock'||isFnKey)e.preventDefault();
     if(!e.repeat){
       const midi=binding.pitch+mappingOffset();
       revealKey(midi);press('k'+e.code,midi,true);
     }
+  }else if(isFnKey&&window.NocturneKeymap?.isFnKeyLocked?.()){
+    e.preventDefault();
   }
 });
 document.addEventListener('keyup',e=>{
@@ -3041,7 +3044,7 @@ window.NocturnePublishedLayers={snapshot:()=>({song:guide.song.value,grade:$('sc
 
 </script>
 <script src="sync-mix.js"></script>
-<script src="keymap-editor.js?v=0a76524bd80e"></script>
+<script src="keymap-editor.js?v=4b1c133b92a9"></script>
 <script>
 /* The native #preset is the only instrument state. This panel is a second view
    of its actual optgroups and options; selecting never starts a voice. */
