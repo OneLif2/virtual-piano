@@ -1,7 +1,8 @@
 """Offline main-to-staff Drive import test; no Google account, credentials, or network.
 
 Requires Python Playwright + Chromium. Run: python tests/drive-import.py
-Optional --live-system checks the published native-chooser path using generated audio.
+Optional --live-system checks the published native-chooser path using generated audio;
+add --require-configured to require the real Cloud Picker button, without signing in.
 CHROMIUM_PATH can select an installed Chrome. --index tests a different main HTML.
 """
 import argparse
@@ -126,7 +127,7 @@ def check(browser, args, case, file):
           AudioBufferSourceNode.prototype.start=function(when,offset){qa.starts.push([this.buffer?.duration,offset]);return start.apply(this,arguments)};
         """)
         p = ctx.new_page()
-        p.set_default_timeout(10000)
+        p.set_default_timeout(60000 if args.live_system else 10000)
         p.on("pageerror", lambda e: log["errors"].append(str(e)))
         p.goto(BASE+"?song=flyMoon&grade=normal")
         p.wait_for_function("window.NocturnePublishedLayers?.snapshot().song === 'flyMoon'")
@@ -153,9 +154,20 @@ def check(browser, args, case, file):
             return {name:row.name,hash:Array.from(new Uint8Array(hash),b=>b.toString(16).padStart(2,'0')).join('')};
           }finally{db.close()}
         }"""
-        if case=="system":
-            assert "系統選檔" in btn.inner_text() and "Drive" in p.locator("#customBackingDriveHelp").inner_text()
-            with p.expect_file_chooser() as event: btn.click()
+        native = case in ("system","native-configured")
+        if native:
+            # Inspect presence only: never read out or print the deployed identifiers.
+            configured=p.evaluate("""() => {const c=window.NocturneDriveConfig;
+                return !!(c?.clientId && c?.apiKey && c?.appId)}""")
+            log["cloudConfigured"]=configured
+            assert not args.require_configured or configured, "Published Drive configuration is missing"
+            if configured:
+                assert btn.inner_text()=="從 Google Drive 選取" and "Google" in p.locator("#customBackingDriveHelp").inner_text()
+                picker=p.locator("#customBackingPick")  # do not authorize or load any Google SDK
+            else:
+                assert "系統選檔" in btn.inner_text() and "Drive" in p.locator("#customBackingDriveHelp").inner_text()
+                picker=btn
+            with p.expect_file_chooser() as event: picker.click()
             event.value.set_files({"name":name,"mimeType":mime,"buffer":media})
         else:
             if case != "ok":
@@ -180,13 +192,16 @@ def check(browser, args, case, file):
                 help_text=p.locator("#customBackingDriveHelp").inner_text()
                 expected_hint={"denied":"授權","cancel":"取消","forbidden":"403","bad-audio":"載入本機原曲"}
                 assert expected_hint[case] in help_text, help_text
-        rowname=name if case in ("system","ok") else "keep.wav"
+        rowname=name if native or case=="ok" else "keep.wav"
         p.wait_for_function("s=>document.querySelector('#customBackingInfo').textContent.includes(s)",arg=rowname)
         assert p.evaluate(rowjs)=={"name":rowname,"hash":hashlib.sha256(media if rowname==name else wav()).hexdigest()}
         assert p.evaluate("qa.writes.length===0 && ![JSON.stringify(localStorage),JSON.stringify(sessionStorage),document.cookie].some(x=>x.includes(qa.token))")
-        if case=="system": assert not log["sdkRequests"] and not log["mediaRequests"]
+        if native: assert not log["sdkRequests"] and not log["mediaRequests"]
         else: assert sorted(log["sdkRequests"])==["accounts.google.com","apis.google.com"]
-        if case in ("system","ok"):
+        if native or case=="ok":
+            p.reload()
+            p.wait_for_function("s=>document.querySelector('#customBackingInfo').textContent.includes(s)",arg=rowname)
+            log["mainRestored"]=True
             p.goto(BASE+"staff/?source=moon&level=normal")
             p.wait_for_function("window.NocturneStaff?.snapshot().noteCount>0")
             p.locator("#scrub").evaluate("e=>{e.value='5.2';e.dispatchEvent(new Event('input'))}")
@@ -201,9 +216,11 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--index",type=Path)
     parser.add_argument("--live-system",action="store_true",help="only allow static GET/HEAD to the production site and use an in-memory generated WAV")
+    parser.add_argument("--require-configured",action="store_true",help="also require that the published Cloud Picker button is configured (no Google requests or sign-in)")
     parser.add_argument("--expect-absent",action="store_true",help="verify a pre-feature page")
     parser.add_argument("--synthetic-m4a",type=Path,help="optional 45-second generated AAC test tone in place of generated WAV")
     args=parser.parse_args()
+    if args.require_configured and not args.live_system: parser.error("--require-configured requires --live-system")
     if args.live_system:
         if args.index or args.expect_absent or args.synthetic_m4a: parser.error("--live-system only tests production with generated WAV")
         BASE="https://onelif2.github.io/virtual-piano/"
@@ -211,7 +228,7 @@ if __name__=="__main__":
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=os.getenv("CHROMIUM_PATH"),args=["--mute-audio"])
         try:
-            for case in (("system",) if args.live_system else ("system","ok","denied","cancel","forbidden","bad-audio")):
+            for case in (("system",) if args.live_system else ("system","native-configured","ok","denied","cancel","forbidden","bad-audio")):
                 check(browser,args,case,file)
         finally:
             browser.close()
