@@ -732,8 +732,12 @@ async function load(){
  for(const id of ['along','demo','restart','scrub','next','prev'])$(id).disabled=true;backingCount=0;showArrangement();
  $('edition').textContent='載入中…';$('pageCount').textContent='—';$('xml').hidden=true;fetcher?.abort();fetcher=new AbortController();
  try{const src=songInfo().file,inline=$($('source').value+'-pack');
-  let parsed;if(inline)parsed=JSON.parse(inline.textContent);
-  else {const r=await fetch(src,{signal:fetcher.signal,cache:'no-cache'});if(!r.ok)throw Error(src+' · HTTP '+r.status);parsed=await r.json();}
+  let parsed=null;
+  if(location.protocol==='http:'||location.protocol==='https:'){
+   try{const r=await fetch(src+'?t='+Date.now(),{signal:fetcher.signal,cache:'no-store'});if(r.ok)parsed=await r.json();}catch(fe){if(fe?.name==='AbortError')throw fe;}
+  }
+  if(!parsed&&inline)parsed=JSON.parse(inline.textContent);
+  if(!parsed){const r=await fetch(src,{signal:fetcher.signal,cache:'no-store'});if(!r.ok)throw Error(src+' · HTTP '+r.status);parsed=await r.json();}
   if(rev!==revision)return;data=parsed;apply();
  }catch(e){if(rev!==revision)return;chart=null;data=null;$('edition').textContent='未能開啟所選譜源';for(const id of ['demo','restart','scrub','next','prev'])$(id).disabled=true;status('載入失敗：'+safe(e)+'。請用本機 HTTP 連結重新整理，或選擇另一譜源。',true);}}
 function address(){const u=new URL(location.href);u.searchParams.delete('bar');u.searchParams.set('source',$('source').value);u.searchParams.set('song',$('source').value);u.searchParams.set('level',$('level').value);history.replaceState(null,'',u);}
