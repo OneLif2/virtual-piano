@@ -570,17 +570,55 @@ function arrangement(c){
  return q.sort((a,b)=>a.n.time-b.n.time||a.n.midi-b.n.midi);
 }
 const IS_LOCAL_HOST=['127.0.0.1','localhost'].includes(location.hostname);
-let moonAudioOn=IS_LOCAL_HOST,moonAudioBuf=null,moonAudioLoad=null,moonAudioUnavailable=!IS_LOCAL_HOST,moonAudioSrc=null;
-function useMoonRecording(){return IS_LOCAL_HOST&&$('source').value==='moon'&&moonAudioOn&&!moonAudioUnavailable;}
+const CUSTOM_BACKING_DB='nocturne.customBacking.v1',CUSTOM_BACKING_STORE='tracks',MOON_DB_KEY='flyMoon';
+let moonAudioOn=IS_LOCAL_HOST,moonAudioBuf=null,moonAudioBytes=null,moonAudioName='song.m4a',moonAudioLoad=null,moonAudioAvailable=IS_LOCAL_HOST,moonAudioSrc=null;
+function openMoonBackingDB(){
+ if(typeof indexedDB==='undefined')return Promise.resolve(null);
+ return new Promise(resolve=>{
+  try{
+   const req=indexedDB.open(CUSTOM_BACKING_DB,1);
+   req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(CUSTOM_BACKING_STORE))req.result.createObjectStore(CUSTOM_BACKING_STORE,{keyPath:'songKey'});};
+   req.onsuccess=()=>resolve(req.result);req.onerror=()=>resolve(null);
+  }catch(_){resolve(null);}
+ });
+}
+async function saveMoonBackingDB(name,u8){
+ const db=await openMoonBackingDB();if(!db)return;
+ return new Promise(resolve=>{
+  try{
+   const tx=db.transaction(CUSTOM_BACKING_STORE,'readwrite');
+   tx.objectStore(CUSTOM_BACKING_STORE).put({songKey:MOON_DB_KEY,name,bytes:u8,savedAt:Date.now()});
+   tx.oncomplete=()=>{db.close();resolve();};tx.onerror=()=>{db.close();resolve();};
+  }catch(_){try{db.close();}catch(__){}resolve();}
+ });
+}
+async function restoreMoonBackingDB(){
+ const db=await openMoonBackingDB();if(!db)return;
+ const row=await new Promise(resolve=>{
+  try{
+   const tx=db.transaction(CUSTOM_BACKING_STORE,'readonly');
+   const req=tx.objectStore(CUSTOM_BACKING_STORE).get(MOON_DB_KEY);
+   req.onsuccess=()=>{db.close();resolve(req.result||null);};req.onerror=()=>{db.close();resolve(null);};
+  }catch(_){try{db.close();}catch(__){}resolve(null);}
+ });
+ if(row?.bytes){
+  moonAudioBytes=row.bytes instanceof Uint8Array?row.bytes:new Uint8Array(row.bytes);
+  moonAudioName=row.name||'song.m4a';moonAudioBuf=null;moonAudioLoad=null;
+  moonAudioAvailable=true;moonAudioOn=true;showArrangement();
+  if($('source').value==='moon'&&!playing)status('已從瀏覽器快取自動載入原曲伴奏：'+moonAudioName+'（按 ▶ Demo 示範 或 ▶ 跟彈 即同步播放）');
+ }
+}
+function useMoonRecording(){return $('source').value==='moon'&&moonAudioOn&&moonAudioAvailable;}
 function ensureMoonAudio(){
  if(moonAudioBuf)return Promise.resolve(moonAudioBuf);
- if(moonAudioUnavailable)return Promise.resolve(null);
+ if(!moonAudioAvailable)return Promise.resolve(null);
  if(!moonAudioLoad){
-  moonAudioLoad=fetch('../media/fly-moon-original.m4a',{credentials:'omit'}).then(r=>{
-   if(!r.ok)throw Error('HTTP '+r.status);
-   return r.arrayBuffer();
-  }).then(ab=>ac.decodeAudioData(ab)).then(buf=>{moonAudioBuf=buf;return buf;}).catch(()=>{
-   moonAudioUnavailable=true;moonAudioLoad=null;showArrangement();return null;
+  const p=moonAudioBytes
+   ?Promise.resolve(moonAudioBytes.slice(0).buffer)
+   :fetch('../media/fly-moon-original.m4a',{credentials:'omit'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.arrayBuffer();});
+  moonAudioLoad=p.then(ab=>ac.decodeAudioData(ab)).then(buf=>{moonAudioBuf=buf;return buf;}).catch(()=>{
+   if(!moonAudioBytes)moonAudioAvailable=false;
+   moonAudioLoad=null;showArrangement();return null;
   });
  }
  return moonAudioLoad;
@@ -591,22 +629,43 @@ function stopMoonAudio(){
  try{s.gain.gain.cancelScheduledValues(ac.currentTime);s.gain.gain.setTargetAtTime(0,ac.currentTime,.006);s.src.stop(ac.currentTime+.03);}catch{}
 }
 function showArrangement(){
- const ref=!!chart&&Array.isArray(chart.backingNoteIds),btn=$('backingToggle'),mbtn=$('moonAudioToggle');
+ const ref=!!chart&&Array.isArray(chart.backingNoteIds),btn=$('backingToggle'),mbtn=$('moonAudioToggle'),mpick=$('moonAudioPick');
  $('arrangement').hidden=!ref;$('along').hidden=!ref;
  $('partCounts').textContent=ref?`演奏 ${notes.length.toLocaleString()} 音 · 伴奏 ${backingCount.toLocaleString()} 音 · ${(notes.length/chart.duration).toFixed(2)} 鍵/秒`:'';
  btn.disabled=!backingCount;btn.textContent=backingCount?(backingOn?'伴奏：開':'伴奏：關'):'全譜 · 無伴奏';
  btn.setAttribute('aria-pressed',String(!!backingCount&&backingOn));
+ const isMoon=$('source').value==='moon';
  if(mbtn){
-  const showMoon=$('source').value==='moon'&&!moonAudioUnavailable;
+  const showMoon=isMoon&&moonAudioAvailable;
   mbtn.hidden=!showMoon;
-  mbtn.textContent=moonAudioOn?'原曲錄音：開':'原曲錄音：關';
+  mbtn.textContent=moonAudioOn?`原曲錄音：開 (${moonAudioName})`:'原曲錄音：關';
   mbtn.setAttribute('aria-pressed',String(showMoon&&moonAudioOn));
+ }
+ if(mpick){
+  mpick.hidden=!isMoon||IS_LOCAL_HOST;
+  mpick.textContent=moonAudioAvailable?'🎵 更換原曲':'🎵 載入原曲 (song.m4a)';
  }
 }
 if($('moonAudioToggle'))$('moonAudioToggle').onclick=()=>{
  moonAudioOn=!moonAudioOn;
  const was=playing;if(was)pause();showArrangement();if(was)start();
 };
+if($('moonAudioPick')&&$('moonAudioFile')){
+ $('moonAudioPick').onclick=()=>$('moonAudioFile').click();
+ $('moonAudioFile').onchange=async e=>{
+  const f=e.target.files?.[0];e.target.value='';if(!f)return;
+  try{
+   const ab=await f.arrayBuffer();
+   moonAudioBytes=new Uint8Array(ab);moonAudioName=f.name;moonAudioBuf=null;moonAudioLoad=null;
+   moonAudioAvailable=true;moonAudioOn=true;
+   await saveMoonBackingDB(f.name,moonAudioBytes);
+   const was=playing;if(was)pause();showArrangement();
+   status('已載入並記住「'+f.name+'」（與鋼琴主頁共用快取，下次自動載入），按 ▶ Demo 示範 或 ▶ 跟彈 即可同步播放！');
+   if(was)start();
+  }catch(err){status('音檔讀取失敗：'+safe(err),true);}
+ };
+}
+restoreMoonBackingDB();
 $('backingToggle').onclick=()=>{if(!backingCount)return;backingOn=!backingOn;
  if(mix?.backing)mix.backing.gain.setTargetAtTime((backingOn&&!useMoonRecording())?BACKING_GAIN:0,ac.currentTime,.008);showArrangement();};
 function makeMix(){
@@ -645,7 +704,7 @@ async function start(){if(!chart||playing||starting)return;const mark=++token;st
   if(paused>=chart.duration-.015)paused=0;startPos=paused;startAt=ac.currentTime+.035;next=queue.findIndex(e=>e.n.time>=paused-.000001);if(next<0)next=queue.length;
   mix=makeMix();eventCount=0;byPart={player:0,backing:0};lastEvent=null;
   if(recBuf&&useMoonRecording()&&startPos<recBuf.duration){
-   const src=ac.createBufferSource(),g=ac.createGain();src.buffer=recBuf;g.gain.value=.68;
+   const src=ac.createBufferSource(),g=ac.createGain();src.buffer=recBuf;g.gain.value=.88;
    src.connect(g).connect(mix.bus);src.start(startAt,startPos);moonAudioSrc={src,gain:g};
   }
   for(let i=0;i<next;i++){const e=queue[i],n=e.n;if(n.time+n.duration>paused)scheduleOne(e,startAt,startAt+n.time+n.duration-paused,paused-n.time);}
