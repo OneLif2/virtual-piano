@@ -184,8 +184,6 @@
 /* Synchronized horizontal single-line cue strip embedded in Grand Staff Studio */
 .pager #horizToggle{padding:4px 9px;font-size:12px}
 .pager #horizToggle[aria-pressed="true"]{color:#164939;background:#d2e8d9;border-color:#699981}
-#moonAudioToggle{min-height:32px;font-size:12px}
-#moonAudioToggle[aria-pressed="true"]{border-color:#f4bd6e;color:#ffe6b5;background:#362d1c}
 .staff-horiz-cue{
   margin:8px 0 6px;
   border-radius:8px;

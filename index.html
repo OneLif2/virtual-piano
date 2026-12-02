@@ -1299,7 +1299,8 @@ if(document.getElementById('customBackingPick')){
     syncCustomBackingUI();
     backingStatus('伴奏：已恢復逐音取樣鋼琴');
   };
-  restoreCustomBackingsFromDB();
+  // The guide and selected song are initialized by a later script.
+  document.addEventListener('DOMContentLoaded',restoreCustomBackingsFromDB,{once:true});
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)backingCancelRequest();});
 
