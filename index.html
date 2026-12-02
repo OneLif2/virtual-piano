@@ -497,9 +497,11 @@ html[data-score-view=horizontal] .read-pitch{overflow:visible}html[data-score-vi
               <div class="actions" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
                 <input id="customBackingInput" type="file" accept="audio/*,.m4a,.mp3,.wav,.ogg" hidden>
                 <button id="customBackingPick" type="button">載入本機原曲（如 song.m4a）</button>
+                <button id="customBackingDrive" type="button" aria-describedby="customBackingDriveHelp">從 Google Drive 選取（系統選檔）</button>
                 <button id="customBackingClear" type="button" hidden>恢復鋼琴伴奏</button>
               </div>
-              <small id="customBackingInfo" class="hint">公開版因版權不含私密錄音；可選取本機 Fly Me To The Moon 的 song.m4a，僅在瀏覽器記憶體即時同步播放。</small>
+              <small id="customBackingDriveHelp" class="hint" aria-live="polite"></small>
+              <small id="customBackingInfo" class="hint" aria-live="polite">選取一個原曲檔案後，會在此瀏覽器記住它並配對到目前所選歌曲。不會公開或上傳至網站。</small>
             </div>
             <label id="alongBoostField" class="field" hidden>手彈音量加強
               <input id="alongBoost" aria-label="手彈音量加強" aria-valuetext="+5 dB" type="range" min="0" max="12" step="1" value="5">
@@ -1086,6 +1088,7 @@ function rhythmRetryInput(a,midi,id){
 }
 
 </script>
+<script src="google-drive-import.js"></script>
 <script>
 /* Shared Web Audio clock: recorded backing is separate from piano key voices. */
 const backingState={buffer:null,loading:null,controller:null,current:null,gain:null,generation:0,lastOffset:0,error:null,customBySong:new Map()};
@@ -1127,6 +1130,18 @@ function backingVolume(){
 }
 /* Browser-private IndexedDB cache so a user-selected local song.m4a auto-loads on every visit (never uploaded). */
 const CUSTOM_BACKING_DB='nocturne.customBacking.v1',CUSTOM_BACKING_STORE='tracks';
+const backingEdits=new Set(), importIntents=new Map(), backingWrites=new Map();
+function beginBackingImport(){
+  const selection={songKey:guide.song.value};
+  importIntents.set(selection.songKey,selection);
+  return selection;
+}
+// Serialize commits for a song: an earlier put must never overtake a later clear/replacement.
+function persistBacking(songKey,write){
+  const next=(backingWrites.get(songKey)||Promise.resolve()).then(write,write);
+  backingWrites.set(songKey,next);
+  return next.finally(()=>{if(backingWrites.get(songKey)===next)backingWrites.delete(songKey);});
+}
 function openCustomBackingDB(){
   if(typeof indexedDB==='undefined')return Promise.resolve(null);
   return new Promise(resolve=>{
@@ -1145,7 +1160,7 @@ async function saveCustomBackingDB(songKey,name,bytes){
       const tx=db.transaction(CUSTOM_BACKING_STORE,'readwrite');
       tx.objectStore(CUSTOM_BACKING_STORE).put({songKey,name,bytes:new Uint8Array(bytes),savedAt:Date.now()});
       tx.oncomplete=()=>{db.close();resolve(true);};
-      tx.onerror=()=>{db.close();resolve(false);};
+      tx.onerror=tx.onabort=()=>{db.close();resolve(false);};
     }catch(_){try{db.close();}catch(__){}resolve(false);}
   });
 }
@@ -1156,7 +1171,7 @@ async function deleteCustomBackingDB(songKey){
       const tx=db.transaction(CUSTOM_BACKING_STORE,'readwrite');
       tx.objectStore(CUSTOM_BACKING_STORE).delete(songKey);
       tx.oncomplete=()=>{db.close();resolve();};
-      tx.onerror=()=>{db.close();resolve();};
+      tx.onerror=tx.onabort=()=>{db.close();resolve();};
     }catch(_){try{db.close();}catch(__){}resolve();}
   });
 }
@@ -1171,7 +1186,7 @@ async function restoreCustomBackingsFromDB(){
     }catch(_){try{db.close();}catch(__){}resolve([]);}
   });
   for(const row of rows){
-    if(row?.songKey&&row?.bytes&&!backingState.customBySong.has(row.songKey)){
+    if(row?.songKey&&row?.bytes&&!backingEdits.has(row.songKey)&&!backingState.customBySong.has(row.songKey)){
       const u8=row.bytes instanceof Uint8Array?row.bytes:new Uint8Array(row.bytes);
       backingState.customBySong.set(row.songKey,{name:row.name||'song.m4a',bytes:u8,buffer:null,restored:true});
     }
@@ -1205,7 +1220,7 @@ function syncCustomBackingUI(){
   clear.hidden=!custom;
   if(custom){
     const dur=custom.buffer?'（'+clockText(custom.buffer.duration)+'）':'（已自動快取，按開始即解碼播放）';
-    info.textContent='已自動載入：'+custom.name+dur+'· 同步取代純鋼琴伴奏，僅儲存在你的瀏覽器本機。';
+    info.textContent='已載入：'+custom.name+dur+(custom.persisted===false?' · 僅限此次使用，未儲存至瀏覽器。':' · 取代此曲的鋼琴伴奏，不會公開或上傳。');
   }else{
     info.textContent='公開版因版權不含私密錄音；選取一次本機 song.m4a 後會記住於瀏覽器快取，下次開啟自動載入播放（不會上傳）。';
   }
@@ -1270,34 +1285,49 @@ function backingStart(a){
 document.getElementById('backingVolume').oninput=backingVolume;
 if(document.getElementById('backingBoost'))document.getElementById('backingBoost').oninput=backingVolume;
 if(document.getElementById('customBackingPick')){
-  document.getElementById('customBackingPick').onclick=()=>document.getElementById('customBackingInput').click();
-  document.getElementById('customBackingInput').onchange=async e=>{
+  const input=document.getElementById('customBackingInput');
+  let nativeSelection;
+  function openSystem(){nativeSelection=beginBackingImport();input.click();}
+  async function importFile(selection,file){
+    const {songKey}=selection, latest=()=>importIntents.get(songKey)===selection;
+    const current=()=>latest()&&guide.song.value===songKey;
+    if(!latest())return;
+    if(!file.size||file.size>32*1024*1024)throw Error('請選取非空白且不超過 32 MiB 的原曲檔案');
+    if(!audio())throw Error('音訊引擎尚未就緒');
+    if(current())backingStatus('背景：正在解碼 '+file.name+'…');
+    const bytes=new Uint8Array(await file.arrayBuffer());
+    const buffer=await ctx.decodeAudioData(bytes.slice().buffer);
+    if(!latest())return;
+    const entry={name:file.name,bytes,buffer};
+    backingEdits.add(songKey);backingState.customBySong.set(songKey,entry);
+    if(current()){backingCancelRequest();if(lesson)pauseLesson();syncCustomBackingUI();}
+    entry.persisted=await persistBacking(songKey,()=>saveCustomBackingDB(songKey,file.name,bytes));
+    if(!current())return;
+    syncCustomBackingUI();
+    backingStatus((entry.persisted?'背景：已載入並記住 ':'背景：僅此次載入 ')+file.name);
+    feedbackText.textContent=entry.persisted?'已記住「'+file.name+'」，按開始即可同步播放。':'瀏覽器未能儲存此檔案；此次仍可播放，下次請重新選取。';
+  }
+  document.getElementById('customBackingPick').onclick=openSystem;
+  input.onchange=async e=>{
     const file=e.target.files?.[0];e.target.value='';
-    if(!file||!audio())return;
-    const songKey=guide.song.value;
-    backingStatus('背景：正在解碼 '+file.name+'…');
-    try{
-      const ab=await file.arrayBuffer();
-      const rawBytes=new Uint8Array(ab.slice(0));
-      const buffer=await ctx.decodeAudioData(ab);
-      backingState.customBySong.set(songKey,{name:file.name,bytes:rawBytes,buffer});
-      await saveCustomBackingDB(songKey,file.name,rawBytes);
-      if(lesson)pauseLesson();
-      syncCustomBackingUI();
-      backingStatus('背景：已載入並記住 '+file.name);
-      feedbackText.textContent='已載入並記住「'+file.name+'」（下次重開會自動載入），按開始即可同步播放。';
-    }catch(err){
-      backingStatus('背景：解碼失敗');
-      feedbackText.textContent='未能解碼音檔：'+(err?.message||err);
+    if(!file)return;
+    const selection=nativeSelection||beginBackingImport();nativeSelection=null;
+    try{await importFile(selection,file);}catch(err){
+      if(importIntents.get(selection.songKey)!==selection||guide.song.value!==selection.songKey)return;
+      backingStatus('背景：匯入失敗');feedbackText.textContent='未能匯入音檔：'+(err?.message||err);
     }
   };
+  input.addEventListener('cancel',()=>{nativeSelection=null;});
+  const driveButton=document.getElementById('customBackingDrive'),driveHelp=document.getElementById('customBackingDriveHelp');
+  if(window.NocturneDriveImport)window.NocturneDriveImport.bind({button:driveButton,help:driveHelp,openSystem,begin:beginBackingImport,importFile});
+  else driveButton.onclick=openSystem;
   document.getElementById('customBackingClear').onclick=async()=>{
-    const songKey=guide.song.value;
-    backingState.customBySong.delete(songKey);
-    await deleteCustomBackingDB(songKey);
-    if(lesson)pauseLesson();
+    const {songKey}=beginBackingImport();
+    backingEdits.add(songKey);backingState.customBySong.delete(songKey);
+    backingCancelRequest();if(lesson)pauseLesson();
     syncCustomBackingUI();
     backingStatus('伴奏：已恢復逐音取樣鋼琴');
+    await persistBacking(songKey,()=>deleteCustomBackingDB(songKey));
   };
   // The guide and selected song are initialized by a later script.
   document.addEventListener('DOMContentLoaded',restoreCustomBackingsFromDB,{once:true});
